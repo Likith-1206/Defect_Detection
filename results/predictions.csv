@@ -1,0 +1,1201 @@
+category,normal_fit,method,image,label,score,flagged
+bottle,10,RGB template,test/broken_large/000.png,broken_large,0.13308796286582947,0
+bottle,10,RGB template,test/broken_large/001.png,broken_large,0.1903761923313141,0
+bottle,10,RGB template,test/broken_large/002.png,broken_large,0.1433963030576706,0
+bottle,10,RGB template,test/broken_large/003.png,broken_large,0.18712492287158966,0
+bottle,10,RGB template,test/broken_large/004.png,broken_large,0.3671507239341736,1
+bottle,10,RGB template,test/broken_large/005.png,broken_large,0.14981205761432648,0
+bottle,10,RGB template,test/broken_large/006.png,broken_large,0.24205592274665833,1
+bottle,10,RGB template,test/broken_large/007.png,broken_large,0.14151515066623688,0
+bottle,10,RGB template,test/broken_large/008.png,broken_large,0.2419975847005844,1
+bottle,10,RGB template,test/broken_large/009.png,broken_large,0.13111358880996704,0
+bottle,10,RGB template,test/broken_large/010.png,broken_large,0.13532841205596924,0
+bottle,10,RGB template,test/broken_large/011.png,broken_large,0.13781720399856567,0
+bottle,10,RGB template,test/broken_large/012.png,broken_large,0.24081896245479584,1
+bottle,10,RGB template,test/broken_large/013.png,broken_large,0.2249646782875061,1
+bottle,10,RGB template,test/broken_large/014.png,broken_large,0.33089324831962585,1
+bottle,10,RGB template,test/broken_large/015.png,broken_large,0.17980897426605225,0
+bottle,10,RGB template,test/broken_large/016.png,broken_large,0.22515453398227692,1
+bottle,10,RGB template,test/broken_large/017.png,broken_large,0.3268516957759857,1
+bottle,10,RGB template,test/broken_large/018.png,broken_large,0.2539723813533783,1
+bottle,10,RGB template,test/broken_large/019.png,broken_large,0.15364819765090942,0
+bottle,10,RGB template,test/broken_small/000.png,broken_small,0.11007985472679138,0
+bottle,10,RGB template,test/broken_small/001.png,broken_small,0.18312020599842072,0
+bottle,10,RGB template,test/broken_small/002.png,broken_small,0.27751559019088745,1
+bottle,10,RGB template,test/broken_small/003.png,broken_small,0.29597708582878113,1
+bottle,10,RGB template,test/broken_small/004.png,broken_small,0.48627063632011414,1
+bottle,10,RGB template,test/broken_small/005.png,broken_small,0.08544518053531647,0
+bottle,10,RGB template,test/broken_small/006.png,broken_small,0.17822349071502686,0
+bottle,10,RGB template,test/broken_small/007.png,broken_small,0.14295004308223724,0
+bottle,10,RGB template,test/broken_small/008.png,broken_small,0.11349232494831085,0
+bottle,10,RGB template,test/broken_small/009.png,broken_small,0.179551362991333,0
+bottle,10,RGB template,test/broken_small/010.png,broken_small,0.2611847221851349,1
+bottle,10,RGB template,test/broken_small/011.png,broken_small,0.18813292682170868,0
+bottle,10,RGB template,test/broken_small/012.png,broken_small,0.2821615934371948,1
+bottle,10,RGB template,test/broken_small/013.png,broken_small,0.16539956629276276,0
+bottle,10,RGB template,test/broken_small/014.png,broken_small,0.17629662156105042,0
+bottle,10,RGB template,test/broken_small/015.png,broken_small,0.09908857941627502,0
+bottle,10,RGB template,test/broken_small/016.png,broken_small,0.1610831618309021,0
+bottle,10,RGB template,test/broken_small/017.png,broken_small,0.3353821039199829,1
+bottle,10,RGB template,test/broken_small/018.png,broken_small,0.4752775728702545,1
+bottle,10,RGB template,test/broken_small/019.png,broken_small,0.18332259356975555,0
+bottle,10,RGB template,test/broken_small/020.png,broken_small,0.3011973798274994,1
+bottle,10,RGB template,test/broken_small/021.png,broken_small,0.1984800100326538,0
+bottle,10,RGB template,test/contamination/000.png,contamination,0.1582561433315277,0
+bottle,10,RGB template,test/contamination/001.png,contamination,0.09575037658214569,0
+bottle,10,RGB template,test/contamination/002.png,contamination,0.15417547523975372,0
+bottle,10,RGB template,test/contamination/003.png,contamination,0.19411712884902954,0
+bottle,10,RGB template,test/contamination/004.png,contamination,0.1166379377245903,0
+bottle,10,RGB template,test/contamination/005.png,contamination,0.2327185422182083,1
+bottle,10,RGB template,test/contamination/006.png,contamination,0.28741738200187683,1
+bottle,10,RGB template,test/contamination/007.png,contamination,0.31324902176856995,1
+bottle,10,RGB template,test/contamination/008.png,contamination,0.10684707015752792,0
+bottle,10,RGB template,test/contamination/009.png,contamination,0.09088460355997086,0
+bottle,10,RGB template,test/contamination/010.png,contamination,0.13009914755821228,0
+bottle,10,RGB template,test/contamination/011.png,contamination,0.14987383782863617,0
+bottle,10,RGB template,test/contamination/012.png,contamination,0.1789945662021637,0
+bottle,10,RGB template,test/contamination/013.png,contamination,0.4142560064792633,1
+bottle,10,RGB template,test/contamination/014.png,contamination,0.1363954246044159,0
+bottle,10,RGB template,test/contamination/015.png,contamination,0.13144031167030334,0
+bottle,10,RGB template,test/contamination/016.png,contamination,0.15254655480384827,0
+bottle,10,RGB template,test/contamination/017.png,contamination,0.5275822877883911,1
+bottle,10,RGB template,test/contamination/018.png,contamination,0.22212514281272888,1
+bottle,10,RGB template,test/contamination/019.png,contamination,0.13236796855926514,0
+bottle,10,RGB template,test/contamination/020.png,contamination,0.15282906591892242,0
+bottle,10,RGB template,test/good/000.png,good,0.16936522722244263,0
+bottle,10,RGB template,test/good/001.png,good,0.06497248262166977,0
+bottle,10,RGB template,test/good/002.png,good,0.10363254696130753,0
+bottle,10,RGB template,test/good/003.png,good,0.10596436262130737,0
+bottle,10,RGB template,test/good/004.png,good,0.06878738105297089,0
+bottle,10,RGB template,test/good/005.png,good,0.1040019616484642,0
+bottle,10,RGB template,test/good/006.png,good,0.08564881980419159,0
+bottle,10,RGB template,test/good/007.png,good,0.08610650151968002,0
+bottle,10,RGB template,test/good/008.png,good,0.08638280630111694,0
+bottle,10,RGB template,test/good/009.png,good,0.08459905534982681,0
+bottle,10,RGB template,test/good/010.png,good,0.14359955489635468,0
+bottle,10,RGB template,test/good/011.png,good,0.08273503184318542,0
+bottle,10,RGB template,test/good/012.png,good,0.11551058292388916,0
+bottle,10,RGB template,test/good/013.png,good,0.13334500789642334,0
+bottle,10,RGB template,test/good/014.png,good,0.11007405072450638,0
+bottle,10,RGB template,test/good/015.png,good,0.08732304722070694,0
+bottle,10,RGB template,test/good/016.png,good,0.10626810789108276,0
+bottle,10,RGB template,test/good/017.png,good,0.10764339566230774,0
+bottle,10,RGB template,test/good/018.png,good,0.09248808026313782,0
+bottle,10,RGB template,test/good/019.png,good,0.11240817606449127,0
+bottle,10,PaDiM,test/broken_large/000.png,broken_large,6.020122528076172,1
+bottle,10,PaDiM,test/broken_large/001.png,broken_large,7.186269760131836,1
+bottle,10,PaDiM,test/broken_large/002.png,broken_large,6.249063491821289,1
+bottle,10,PaDiM,test/broken_large/003.png,broken_large,6.515350818634033,1
+bottle,10,PaDiM,test/broken_large/004.png,broken_large,7.316784381866455,1
+bottle,10,PaDiM,test/broken_large/005.png,broken_large,5.4471435546875,1
+bottle,10,PaDiM,test/broken_large/006.png,broken_large,6.181299209594727,1
+bottle,10,PaDiM,test/broken_large/007.png,broken_large,6.511882305145264,1
+bottle,10,PaDiM,test/broken_large/008.png,broken_large,7.010527610778809,1
+bottle,10,PaDiM,test/broken_large/009.png,broken_large,5.594047546386719,1
+bottle,10,PaDiM,test/broken_large/010.png,broken_large,6.022665977478027,1
+bottle,10,PaDiM,test/broken_large/011.png,broken_large,6.032342433929443,1
+bottle,10,PaDiM,test/broken_large/012.png,broken_large,6.075827121734619,1
+bottle,10,PaDiM,test/broken_large/013.png,broken_large,6.400681972503662,1
+bottle,10,PaDiM,test/broken_large/014.png,broken_large,7.330251693725586,1
+bottle,10,PaDiM,test/broken_large/015.png,broken_large,6.07676362991333,1
+bottle,10,PaDiM,test/broken_large/016.png,broken_large,6.919543266296387,1
+bottle,10,PaDiM,test/broken_large/017.png,broken_large,6.402071475982666,1
+bottle,10,PaDiM,test/broken_large/018.png,broken_large,6.608367919921875,1
+bottle,10,PaDiM,test/broken_large/019.png,broken_large,6.055659770965576,1
+bottle,10,PaDiM,test/broken_small/000.png,broken_small,4.679893970489502,1
+bottle,10,PaDiM,test/broken_small/001.png,broken_small,6.674711227416992,1
+bottle,10,PaDiM,test/broken_small/002.png,broken_small,5.470290184020996,1
+bottle,10,PaDiM,test/broken_small/003.png,broken_small,6.34435510635376,1
+bottle,10,PaDiM,test/broken_small/004.png,broken_small,7.164937496185303,1
+bottle,10,PaDiM,test/broken_small/005.png,broken_small,5.078604221343994,1
+bottle,10,PaDiM,test/broken_small/006.png,broken_small,5.726166248321533,1
+bottle,10,PaDiM,test/broken_small/007.png,broken_small,5.737959861755371,1
+bottle,10,PaDiM,test/broken_small/008.png,broken_small,4.7644362449646,1
+bottle,10,PaDiM,test/broken_small/009.png,broken_small,5.688342571258545,1
+bottle,10,PaDiM,test/broken_small/010.png,broken_small,5.578735828399658,1
+bottle,10,PaDiM,test/broken_small/011.png,broken_small,6.702524662017822,1
+bottle,10,PaDiM,test/broken_small/012.png,broken_small,6.7691755294799805,1
+bottle,10,PaDiM,test/broken_small/013.png,broken_small,6.432067394256592,1
+bottle,10,PaDiM,test/broken_small/014.png,broken_small,5.636443614959717,1
+bottle,10,PaDiM,test/broken_small/015.png,broken_small,5.173041820526123,1
+bottle,10,PaDiM,test/broken_small/016.png,broken_small,6.235384941101074,1
+bottle,10,PaDiM,test/broken_small/017.png,broken_small,6.53029203414917,1
+bottle,10,PaDiM,test/broken_small/018.png,broken_small,7.405099868774414,1
+bottle,10,PaDiM,test/broken_small/019.png,broken_small,7.043563365936279,1
+bottle,10,PaDiM,test/broken_small/020.png,broken_small,6.260382175445557,1
+bottle,10,PaDiM,test/broken_small/021.png,broken_small,6.297360420227051,1
+bottle,10,PaDiM,test/contamination/000.png,contamination,5.6284098625183105,1
+bottle,10,PaDiM,test/contamination/001.png,contamination,4.813229560852051,1
+bottle,10,PaDiM,test/contamination/002.png,contamination,6.148219585418701,1
+bottle,10,PaDiM,test/contamination/003.png,contamination,4.178783893585205,1
+bottle,10,PaDiM,test/contamination/004.png,contamination,4.387066841125488,1
+bottle,10,PaDiM,test/contamination/005.png,contamination,7.859812259674072,1
+bottle,10,PaDiM,test/contamination/006.png,contamination,6.260211944580078,1
+bottle,10,PaDiM,test/contamination/007.png,contamination,11.377991676330566,1
+bottle,10,PaDiM,test/contamination/008.png,contamination,5.301431179046631,1
+bottle,10,PaDiM,test/contamination/009.png,contamination,5.19028902053833,1
+bottle,10,PaDiM,test/contamination/010.png,contamination,5.3861308097839355,1
+bottle,10,PaDiM,test/contamination/011.png,contamination,5.3586106300354,1
+bottle,10,PaDiM,test/contamination/012.png,contamination,4.980629920959473,1
+bottle,10,PaDiM,test/contamination/013.png,contamination,8.152037620544434,1
+bottle,10,PaDiM,test/contamination/014.png,contamination,6.621296405792236,1
+bottle,10,PaDiM,test/contamination/015.png,contamination,7.052417755126953,1
+bottle,10,PaDiM,test/contamination/016.png,contamination,4.394715309143066,1
+bottle,10,PaDiM,test/contamination/017.png,contamination,8.826111793518066,1
+bottle,10,PaDiM,test/contamination/018.png,contamination,8.281128883361816,1
+bottle,10,PaDiM,test/contamination/019.png,contamination,4.01843786239624,1
+bottle,10,PaDiM,test/contamination/020.png,contamination,6.10128116607666,1
+bottle,10,PaDiM,test/good/000.png,good,3.1361100673675537,0
+bottle,10,PaDiM,test/good/001.png,good,2.699878215789795,0
+bottle,10,PaDiM,test/good/002.png,good,3.3521816730499268,0
+bottle,10,PaDiM,test/good/003.png,good,2.5216739177703857,0
+bottle,10,PaDiM,test/good/004.png,good,2.6413841247558594,0
+bottle,10,PaDiM,test/good/005.png,good,2.4325709342956543,0
+bottle,10,PaDiM,test/good/006.png,good,4.97492790222168,1
+bottle,10,PaDiM,test/good/007.png,good,2.9044699668884277,0
+bottle,10,PaDiM,test/good/008.png,good,3.07352876663208,0
+bottle,10,PaDiM,test/good/009.png,good,3.1387550830841064,0
+bottle,10,PaDiM,test/good/010.png,good,3.1532578468322754,0
+bottle,10,PaDiM,test/good/011.png,good,2.602328062057495,0
+bottle,10,PaDiM,test/good/012.png,good,3.232365846633911,0
+bottle,10,PaDiM,test/good/013.png,good,2.691112995147705,0
+bottle,10,PaDiM,test/good/014.png,good,2.856274366378784,0
+bottle,10,PaDiM,test/good/015.png,good,3.2696735858917236,0
+bottle,10,PaDiM,test/good/016.png,good,3.159269332885742,0
+bottle,10,PaDiM,test/good/017.png,good,2.9872686862945557,0
+bottle,10,PaDiM,test/good/018.png,good,3.661520481109619,0
+bottle,10,PaDiM,test/good/019.png,good,3.3297672271728516,0
+bottle,30,RGB template,test/broken_large/000.png,broken_large,0.13051250576972961,0
+bottle,30,RGB template,test/broken_large/001.png,broken_large,0.188517764210701,0
+bottle,30,RGB template,test/broken_large/002.png,broken_large,0.13958802819252014,0
+bottle,30,RGB template,test/broken_large/003.png,broken_large,0.18650779128074646,0
+bottle,30,RGB template,test/broken_large/004.png,broken_large,0.3617343008518219,1
+bottle,30,RGB template,test/broken_large/005.png,broken_large,0.14619936048984528,0
+bottle,30,RGB template,test/broken_large/006.png,broken_large,0.23614582419395447,1
+bottle,30,RGB template,test/broken_large/007.png,broken_large,0.13772256672382355,0
+bottle,30,RGB template,test/broken_large/008.png,broken_large,0.23500356078147888,1
+bottle,30,RGB template,test/broken_large/009.png,broken_large,0.12399770319461823,0
+bottle,30,RGB template,test/broken_large/010.png,broken_large,0.13226860761642456,0
+bottle,30,RGB template,test/broken_large/011.png,broken_large,0.13440962135791779,0
+bottle,30,RGB template,test/broken_large/012.png,broken_large,0.2359744906425476,1
+bottle,30,RGB template,test/broken_large/013.png,broken_large,0.20837020874023438,1
+bottle,30,RGB template,test/broken_large/014.png,broken_large,0.3268067240715027,1
+bottle,30,RGB template,test/broken_large/015.png,broken_large,0.17890986800193787,0
+bottle,30,RGB template,test/broken_large/016.png,broken_large,0.22242949903011322,1
+bottle,30,RGB template,test/broken_large/017.png,broken_large,0.31989771127700806,1
+bottle,30,RGB template,test/broken_large/018.png,broken_large,0.2488933801651001,1
+bottle,30,RGB template,test/broken_large/019.png,broken_large,0.14923852682113647,0
+bottle,30,RGB template,test/broken_small/000.png,broken_small,0.10521968454122543,0
+bottle,30,RGB template,test/broken_small/001.png,broken_small,0.17937543988227844,0
+bottle,30,RGB template,test/broken_small/002.png,broken_small,0.27641627192497253,1
+bottle,30,RGB template,test/broken_small/003.png,broken_small,0.2928723692893982,1
+bottle,30,RGB template,test/broken_small/004.png,broken_small,0.48034802079200745,1
+bottle,30,RGB template,test/broken_small/005.png,broken_small,0.08074211329221725,0
+bottle,30,RGB template,test/broken_small/006.png,broken_small,0.17134007811546326,0
+bottle,30,RGB template,test/broken_small/007.png,broken_small,0.13684001564979553,0
+bottle,30,RGB template,test/broken_small/008.png,broken_small,0.09943258762359619,0
+bottle,30,RGB template,test/broken_small/009.png,broken_small,0.17475064098834991,0
+bottle,30,RGB template,test/broken_small/010.png,broken_small,0.25686562061309814,1
+bottle,30,RGB template,test/broken_small/011.png,broken_small,0.18230895698070526,0
+bottle,30,RGB template,test/broken_small/012.png,broken_small,0.27658504247665405,1
+bottle,30,RGB template,test/broken_small/013.png,broken_small,0.15512403845787048,0
+bottle,30,RGB template,test/broken_small/014.png,broken_small,0.17164313793182373,0
+bottle,30,RGB template,test/broken_small/015.png,broken_small,0.09477832168340683,0
+bottle,30,RGB template,test/broken_small/016.png,broken_small,0.15765932202339172,0
+bottle,30,RGB template,test/broken_small/017.png,broken_small,0.330490380525589,1
+bottle,30,RGB template,test/broken_small/018.png,broken_small,0.46912112832069397,1
+bottle,30,RGB template,test/broken_small/019.png,broken_small,0.17796562612056732,0
+bottle,30,RGB template,test/broken_small/020.png,broken_small,0.3007604479789734,1
+bottle,30,RGB template,test/broken_small/021.png,broken_small,0.19839774072170258,1
+bottle,30,RGB template,test/contamination/000.png,contamination,0.15772147476673126,0
+bottle,30,RGB template,test/contamination/001.png,contamination,0.09244322031736374,0
+bottle,30,RGB template,test/contamination/002.png,contamination,0.15678980946540833,0
+bottle,30,RGB template,test/contamination/003.png,contamination,0.18031281232833862,0
+bottle,30,RGB template,test/contamination/004.png,contamination,0.1193569079041481,0
+bottle,30,RGB template,test/contamination/005.png,contamination,0.23201581835746765,1
+bottle,30,RGB template,test/contamination/006.png,contamination,0.28557485342025757,1
+bottle,30,RGB template,test/contamination/007.png,contamination,0.3130212724208832,1
+bottle,30,RGB template,test/contamination/008.png,contamination,0.10445921868085861,0
+bottle,30,RGB template,test/contamination/009.png,contamination,0.08798351883888245,0
+bottle,30,RGB template,test/contamination/010.png,contamination,0.1354507952928543,0
+bottle,30,RGB template,test/contamination/011.png,contamination,0.1492735743522644,0
+bottle,30,RGB template,test/contamination/012.png,contamination,0.1786889284849167,0
+bottle,30,RGB template,test/contamination/013.png,contamination,0.415867418050766,1
+bottle,30,RGB template,test/contamination/014.png,contamination,0.14787563681602478,0
+bottle,30,RGB template,test/contamination/015.png,contamination,0.1383335441350937,0
+bottle,30,RGB template,test/contamination/016.png,contamination,0.15916839241981506,0
+bottle,30,RGB template,test/contamination/017.png,contamination,0.5282273888587952,1
+bottle,30,RGB template,test/contamination/018.png,contamination,0.22598856687545776,1
+bottle,30,RGB template,test/contamination/019.png,contamination,0.12756989896297455,0
+bottle,30,RGB template,test/contamination/020.png,contamination,0.15228693187236786,0
+bottle,30,RGB template,test/good/000.png,good,0.15300334990024567,0
+bottle,30,RGB template,test/good/001.png,good,0.060763295739889145,0
+bottle,30,RGB template,test/good/002.png,good,0.10457393527030945,0
+bottle,30,RGB template,test/good/003.png,good,0.11929547041654587,0
+bottle,30,RGB template,test/good/004.png,good,0.07382892072200775,0
+bottle,30,RGB template,test/good/005.png,good,0.09630145877599716,0
+bottle,30,RGB template,test/good/006.png,good,0.09943675249814987,0
+bottle,30,RGB template,test/good/007.png,good,0.08760126680135727,0
+bottle,30,RGB template,test/good/008.png,good,0.07903222739696503,0
+bottle,30,RGB template,test/good/009.png,good,0.0893397331237793,0
+bottle,30,RGB template,test/good/010.png,good,0.13403302431106567,0
+bottle,30,RGB template,test/good/011.png,good,0.08408448845148087,0
+bottle,30,RGB template,test/good/012.png,good,0.10545720160007477,0
+bottle,30,RGB template,test/good/013.png,good,0.13482807576656342,0
+bottle,30,RGB template,test/good/014.png,good,0.09818125516176224,0
+bottle,30,RGB template,test/good/015.png,good,0.07702246308326721,0
+bottle,30,RGB template,test/good/016.png,good,0.0927547737956047,0
+bottle,30,RGB template,test/good/017.png,good,0.0952867940068245,0
+bottle,30,RGB template,test/good/018.png,good,0.09272819757461548,0
+bottle,30,RGB template,test/good/019.png,good,0.11519020795822144,0
+bottle,30,PaDiM,test/broken_large/000.png,broken_large,5.669678211212158,1
+bottle,30,PaDiM,test/broken_large/001.png,broken_large,7.051759243011475,1
+bottle,30,PaDiM,test/broken_large/002.png,broken_large,5.966626167297363,1
+bottle,30,PaDiM,test/broken_large/003.png,broken_large,6.360447406768799,1
+bottle,30,PaDiM,test/broken_large/004.png,broken_large,7.192723274230957,1
+bottle,30,PaDiM,test/broken_large/005.png,broken_large,5.244863033294678,1
+bottle,30,PaDiM,test/broken_large/006.png,broken_large,5.920821189880371,1
+bottle,30,PaDiM,test/broken_large/007.png,broken_large,6.376813888549805,1
+bottle,30,PaDiM,test/broken_large/008.png,broken_large,6.762661933898926,1
+bottle,30,PaDiM,test/broken_large/009.png,broken_large,5.465435981750488,1
+bottle,30,PaDiM,test/broken_large/010.png,broken_large,5.770385265350342,1
+bottle,30,PaDiM,test/broken_large/011.png,broken_large,5.92720365524292,1
+bottle,30,PaDiM,test/broken_large/012.png,broken_large,5.899198532104492,1
+bottle,30,PaDiM,test/broken_large/013.png,broken_large,6.201139450073242,1
+bottle,30,PaDiM,test/broken_large/014.png,broken_large,7.173348903656006,1
+bottle,30,PaDiM,test/broken_large/015.png,broken_large,5.977129936218262,1
+bottle,30,PaDiM,test/broken_large/016.png,broken_large,6.73024320602417,1
+bottle,30,PaDiM,test/broken_large/017.png,broken_large,6.210801124572754,1
+bottle,30,PaDiM,test/broken_large/018.png,broken_large,6.3644490242004395,1
+bottle,30,PaDiM,test/broken_large/019.png,broken_large,5.940951824188232,1
+bottle,30,PaDiM,test/broken_small/000.png,broken_small,4.553708553314209,1
+bottle,30,PaDiM,test/broken_small/001.png,broken_small,6.403287887573242,1
+bottle,30,PaDiM,test/broken_small/002.png,broken_small,5.265750885009766,1
+bottle,30,PaDiM,test/broken_small/003.png,broken_small,6.274113178253174,1
+bottle,30,PaDiM,test/broken_small/004.png,broken_small,7.103758335113525,1
+bottle,30,PaDiM,test/broken_small/005.png,broken_small,5.0403971672058105,1
+bottle,30,PaDiM,test/broken_small/006.png,broken_small,5.577401638031006,1
+bottle,30,PaDiM,test/broken_small/007.png,broken_small,5.438457012176514,1
+bottle,30,PaDiM,test/broken_small/008.png,broken_small,4.621481895446777,1
+bottle,30,PaDiM,test/broken_small/009.png,broken_small,5.618634223937988,1
+bottle,30,PaDiM,test/broken_small/010.png,broken_small,5.4908857345581055,1
+bottle,30,PaDiM,test/broken_small/011.png,broken_small,6.629256725311279,1
+bottle,30,PaDiM,test/broken_small/012.png,broken_small,6.627537250518799,1
+bottle,30,PaDiM,test/broken_small/013.png,broken_small,6.316196918487549,1
+bottle,30,PaDiM,test/broken_small/014.png,broken_small,5.590368747711182,1
+bottle,30,PaDiM,test/broken_small/015.png,broken_small,4.847745895385742,1
+bottle,30,PaDiM,test/broken_small/016.png,broken_small,6.041961669921875,1
+bottle,30,PaDiM,test/broken_small/017.png,broken_small,6.313680648803711,1
+bottle,30,PaDiM,test/broken_small/018.png,broken_small,7.351247787475586,1
+bottle,30,PaDiM,test/broken_small/019.png,broken_small,6.872092247009277,1
+bottle,30,PaDiM,test/broken_small/020.png,broken_small,6.106626033782959,1
+bottle,30,PaDiM,test/broken_small/021.png,broken_small,6.204296588897705,1
+bottle,30,PaDiM,test/contamination/000.png,contamination,5.560248374938965,1
+bottle,30,PaDiM,test/contamination/001.png,contamination,4.736741065979004,1
+bottle,30,PaDiM,test/contamination/002.png,contamination,5.996811866760254,1
+bottle,30,PaDiM,test/contamination/003.png,contamination,3.99959659576416,1
+bottle,30,PaDiM,test/contamination/004.png,contamination,4.224743366241455,1
+bottle,30,PaDiM,test/contamination/005.png,contamination,7.681450366973877,1
+bottle,30,PaDiM,test/contamination/006.png,contamination,6.099321365356445,1
+bottle,30,PaDiM,test/contamination/007.png,contamination,11.356513023376465,1
+bottle,30,PaDiM,test/contamination/008.png,contamination,5.252248287200928,1
+bottle,30,PaDiM,test/contamination/009.png,contamination,5.171273708343506,1
+bottle,30,PaDiM,test/contamination/010.png,contamination,5.3608598709106445,1
+bottle,30,PaDiM,test/contamination/011.png,contamination,5.289216041564941,1
+bottle,30,PaDiM,test/contamination/012.png,contamination,4.854519367218018,1
+bottle,30,PaDiM,test/contamination/013.png,contamination,8.038797378540039,1
+bottle,30,PaDiM,test/contamination/014.png,contamination,6.624731540679932,1
+bottle,30,PaDiM,test/contamination/015.png,contamination,7.205488204956055,1
+bottle,30,PaDiM,test/contamination/016.png,contamination,4.297184467315674,1
+bottle,30,PaDiM,test/contamination/017.png,contamination,8.810176849365234,1
+bottle,30,PaDiM,test/contamination/018.png,contamination,8.155379295349121,1
+bottle,30,PaDiM,test/contamination/019.png,contamination,3.9539971351623535,1
+bottle,30,PaDiM,test/contamination/020.png,contamination,5.5923895835876465,1
+bottle,30,PaDiM,test/good/000.png,good,2.904254198074341,0
+bottle,30,PaDiM,test/good/001.png,good,2.4669296741485596,0
+bottle,30,PaDiM,test/good/002.png,good,3.0565989017486572,0
+bottle,30,PaDiM,test/good/003.png,good,2.3553452491760254,0
+bottle,30,PaDiM,test/good/004.png,good,2.331928253173828,0
+bottle,30,PaDiM,test/good/005.png,good,2.2253594398498535,0
+bottle,30,PaDiM,test/good/006.png,good,4.541492938995361,1
+bottle,30,PaDiM,test/good/007.png,good,2.671767234802246,0
+bottle,30,PaDiM,test/good/008.png,good,2.692538022994995,0
+bottle,30,PaDiM,test/good/009.png,good,3.030366897583008,0
+bottle,30,PaDiM,test/good/010.png,good,3.0403382778167725,0
+bottle,30,PaDiM,test/good/011.png,good,2.5111265182495117,0
+bottle,30,PaDiM,test/good/012.png,good,2.7817201614379883,0
+bottle,30,PaDiM,test/good/013.png,good,2.391653299331665,0
+bottle,30,PaDiM,test/good/014.png,good,2.4488532543182373,0
+bottle,30,PaDiM,test/good/015.png,good,3.0218923091888428,0
+bottle,30,PaDiM,test/good/016.png,good,2.969681978225708,0
+bottle,30,PaDiM,test/good/017.png,good,2.921367883682251,0
+bottle,30,PaDiM,test/good/018.png,good,2.961960554122925,0
+bottle,30,PaDiM,test/good/019.png,good,3.0978212356567383,0
+bottle,169,RGB template,test/broken_large/000.png,broken_large,0.1328897625207901,0
+bottle,169,RGB template,test/broken_large/001.png,broken_large,0.19047270715236664,0
+bottle,169,RGB template,test/broken_large/002.png,broken_large,0.14040349423885345,0
+bottle,169,RGB template,test/broken_large/003.png,broken_large,0.19307877123355865,0
+bottle,169,RGB template,test/broken_large/004.png,broken_large,0.3613048195838928,1
+bottle,169,RGB template,test/broken_large/005.png,broken_large,0.14721623063087463,0
+bottle,169,RGB template,test/broken_large/006.png,broken_large,0.23784665763378143,1
+bottle,169,RGB template,test/broken_large/007.png,broken_large,0.1395554095506668,0
+bottle,169,RGB template,test/broken_large/008.png,broken_large,0.23554512858390808,1
+bottle,169,RGB template,test/broken_large/009.png,broken_large,0.12503457069396973,0
+bottle,169,RGB template,test/broken_large/010.png,broken_large,0.13710258901119232,0
+bottle,169,RGB template,test/broken_large/011.png,broken_large,0.13421383500099182,0
+bottle,169,RGB template,test/broken_large/012.png,broken_large,0.23938462138175964,1
+bottle,169,RGB template,test/broken_large/013.png,broken_large,0.21764357388019562,1
+bottle,169,RGB template,test/broken_large/014.png,broken_large,0.3269140422344208,1
+bottle,169,RGB template,test/broken_large/015.png,broken_large,0.1800205260515213,0
+bottle,169,RGB template,test/broken_large/016.png,broken_large,0.221751868724823,1
+bottle,169,RGB template,test/broken_large/017.png,broken_large,0.3215296268463135,1
+bottle,169,RGB template,test/broken_large/018.png,broken_large,0.2511219382286072,1
+bottle,169,RGB template,test/broken_large/019.png,broken_large,0.14942346513271332,0
+bottle,169,RGB template,test/broken_small/000.png,broken_small,0.10120358318090439,0
+bottle,169,RGB template,test/broken_small/001.png,broken_small,0.1788693070411682,0
+bottle,169,RGB template,test/broken_small/002.png,broken_small,0.2774364948272705,1
+bottle,169,RGB template,test/broken_small/003.png,broken_small,0.29263949394226074,1
+bottle,169,RGB template,test/broken_small/004.png,broken_small,0.48035264015197754,1
+bottle,169,RGB template,test/broken_small/005.png,broken_small,0.0820266529917717,0
+bottle,169,RGB template,test/broken_small/006.png,broken_small,0.17099277675151825,0
+bottle,169,RGB template,test/broken_small/007.png,broken_small,0.13719557225704193,0
+bottle,169,RGB template,test/broken_small/008.png,broken_small,0.10187409818172455,0
+bottle,169,RGB template,test/broken_small/009.png,broken_small,0.1746888905763626,0
+bottle,169,RGB template,test/broken_small/010.png,broken_small,0.25762939453125,1
+bottle,169,RGB template,test/broken_small/011.png,broken_small,0.18181243538856506,0
+bottle,169,RGB template,test/broken_small/012.png,broken_small,0.27646738290786743,1
+bottle,169,RGB template,test/broken_small/013.png,broken_small,0.15728874504566193,0
+bottle,169,RGB template,test/broken_small/014.png,broken_small,0.17098373174667358,0
+bottle,169,RGB template,test/broken_small/015.png,broken_small,0.09283746778964996,0
+bottle,169,RGB template,test/broken_small/016.png,broken_small,0.16072046756744385,0
+bottle,169,RGB template,test/broken_small/017.png,broken_small,0.32972729206085205,1
+bottle,169,RGB template,test/broken_small/018.png,broken_small,0.4690740406513214,1
+bottle,169,RGB template,test/broken_small/019.png,broken_small,0.18082717061042786,0
+bottle,169,RGB template,test/broken_small/020.png,broken_small,0.3007950186729431,1
+bottle,169,RGB template,test/broken_small/021.png,broken_small,0.1989905834197998,1
+bottle,169,RGB template,test/contamination/000.png,contamination,0.15633021295070648,0
+bottle,169,RGB template,test/contamination/001.png,contamination,0.09359870105981827,0
+bottle,169,RGB template,test/contamination/002.png,contamination,0.1572842299938202,0
+bottle,169,RGB template,test/contamination/003.png,contamination,0.1854649782180786,0
+bottle,169,RGB template,test/contamination/004.png,contamination,0.12469260394573212,0
+bottle,169,RGB template,test/contamination/005.png,contamination,0.23054760694503784,1
+bottle,169,RGB template,test/contamination/006.png,contamination,0.2834727466106415,1
+bottle,169,RGB template,test/contamination/007.png,contamination,0.3128024935722351,1
+bottle,169,RGB template,test/contamination/008.png,contamination,0.10704751312732697,0
+bottle,169,RGB template,test/contamination/009.png,contamination,0.08712566643953323,0
+bottle,169,RGB template,test/contamination/010.png,contamination,0.13243383169174194,0
+bottle,169,RGB template,test/contamination/011.png,contamination,0.1486019641160965,0
+bottle,169,RGB template,test/contamination/012.png,contamination,0.1778365820646286,0
+bottle,169,RGB template,test/contamination/013.png,contamination,0.41706550121307373,1
+bottle,169,RGB template,test/contamination/014.png,contamination,0.14494609832763672,0
+bottle,169,RGB template,test/contamination/015.png,contamination,0.13784511387348175,0
+bottle,169,RGB template,test/contamination/016.png,contamination,0.15951110422611237,0
+bottle,169,RGB template,test/contamination/017.png,contamination,0.5283262133598328,1
+bottle,169,RGB template,test/contamination/018.png,contamination,0.22624507546424866,1
+bottle,169,RGB template,test/contamination/019.png,contamination,0.12111172080039978,0
+bottle,169,RGB template,test/contamination/020.png,contamination,0.15099743008613586,0
+bottle,169,RGB template,test/good/000.png,good,0.16015322506427765,0
+bottle,169,RGB template,test/good/001.png,good,0.05903316289186478,0
+bottle,169,RGB template,test/good/002.png,good,0.1023317202925682,0
+bottle,169,RGB template,test/good/003.png,good,0.10879447311162949,0
+bottle,169,RGB template,test/good/004.png,good,0.07643478363752365,0
+bottle,169,RGB template,test/good/005.png,good,0.09432534128427505,0
+bottle,169,RGB template,test/good/006.png,good,0.0996018573641777,0
+bottle,169,RGB template,test/good/007.png,good,0.09470441937446594,0
+bottle,169,RGB template,test/good/008.png,good,0.07585691660642624,0
+bottle,169,RGB template,test/good/009.png,good,0.09246829897165298,0
+bottle,169,RGB template,test/good/010.png,good,0.1366855949163437,0
+bottle,169,RGB template,test/good/011.png,good,0.08521409332752228,0
+bottle,169,RGB template,test/good/012.png,good,0.10970582067966461,0
+bottle,169,RGB template,test/good/013.png,good,0.12855394184589386,0
+bottle,169,RGB template,test/good/014.png,good,0.09493642300367355,0
+bottle,169,RGB template,test/good/015.png,good,0.07338942587375641,0
+bottle,169,RGB template,test/good/016.png,good,0.09118503332138062,0
+bottle,169,RGB template,test/good/017.png,good,0.0921735167503357,0
+bottle,169,RGB template,test/good/018.png,good,0.1001129001379013,0
+bottle,169,RGB template,test/good/019.png,good,0.10511917620897293,0
+bottle,169,PaDiM,test/broken_large/000.png,broken_large,5.643743991851807,1
+bottle,169,PaDiM,test/broken_large/001.png,broken_large,6.974887371063232,1
+bottle,169,PaDiM,test/broken_large/002.png,broken_large,5.929177284240723,1
+bottle,169,PaDiM,test/broken_large/003.png,broken_large,6.327781677246094,1
+bottle,169,PaDiM,test/broken_large/004.png,broken_large,7.181392669677734,1
+bottle,169,PaDiM,test/broken_large/005.png,broken_large,5.206416130065918,1
+bottle,169,PaDiM,test/broken_large/006.png,broken_large,5.900862216949463,1
+bottle,169,PaDiM,test/broken_large/007.png,broken_large,6.320971488952637,1
+bottle,169,PaDiM,test/broken_large/008.png,broken_large,6.711694240570068,1
+bottle,169,PaDiM,test/broken_large/009.png,broken_large,5.42814302444458,1
+bottle,169,PaDiM,test/broken_large/010.png,broken_large,5.719676494598389,1
+bottle,169,PaDiM,test/broken_large/011.png,broken_large,5.961017608642578,1
+bottle,169,PaDiM,test/broken_large/012.png,broken_large,5.883421897888184,1
+bottle,169,PaDiM,test/broken_large/013.png,broken_large,6.155322551727295,1
+bottle,169,PaDiM,test/broken_large/014.png,broken_large,7.142275333404541,1
+bottle,169,PaDiM,test/broken_large/015.png,broken_large,5.925732135772705,1
+bottle,169,PaDiM,test/broken_large/016.png,broken_large,6.581966876983643,1
+bottle,169,PaDiM,test/broken_large/017.png,broken_large,6.17702054977417,1
+bottle,169,PaDiM,test/broken_large/018.png,broken_large,6.37948751449585,1
+bottle,169,PaDiM,test/broken_large/019.png,broken_large,5.911831855773926,1
+bottle,169,PaDiM,test/broken_small/000.png,broken_small,4.543527126312256,1
+bottle,169,PaDiM,test/broken_small/001.png,broken_small,6.458272457122803,1
+bottle,169,PaDiM,test/broken_small/002.png,broken_small,5.246133804321289,1
+bottle,169,PaDiM,test/broken_small/003.png,broken_small,6.237819671630859,1
+bottle,169,PaDiM,test/broken_small/004.png,broken_small,6.991437911987305,1
+bottle,169,PaDiM,test/broken_small/005.png,broken_small,5.008004665374756,1
+bottle,169,PaDiM,test/broken_small/006.png,broken_small,5.568132400512695,1
+bottle,169,PaDiM,test/broken_small/007.png,broken_small,5.394478797912598,1
+bottle,169,PaDiM,test/broken_small/008.png,broken_small,4.603331089019775,1
+bottle,169,PaDiM,test/broken_small/009.png,broken_small,5.581582069396973,1
+bottle,169,PaDiM,test/broken_small/010.png,broken_small,5.452598571777344,1
+bottle,169,PaDiM,test/broken_small/011.png,broken_small,6.644996166229248,1
+bottle,169,PaDiM,test/broken_small/012.png,broken_small,6.65653657913208,1
+bottle,169,PaDiM,test/broken_small/013.png,broken_small,6.1265082359313965,1
+bottle,169,PaDiM,test/broken_small/014.png,broken_small,5.498978137969971,1
+bottle,169,PaDiM,test/broken_small/015.png,broken_small,4.91611909866333,1
+bottle,169,PaDiM,test/broken_small/016.png,broken_small,5.990832328796387,1
+bottle,169,PaDiM,test/broken_small/017.png,broken_small,6.230161666870117,1
+bottle,169,PaDiM,test/broken_small/018.png,broken_small,7.26309061050415,1
+bottle,169,PaDiM,test/broken_small/019.png,broken_small,6.839319229125977,1
+bottle,169,PaDiM,test/broken_small/020.png,broken_small,6.104502201080322,1
+bottle,169,PaDiM,test/broken_small/021.png,broken_small,6.147146701812744,1
+bottle,169,PaDiM,test/contamination/000.png,contamination,5.418245315551758,1
+bottle,169,PaDiM,test/contamination/001.png,contamination,4.698480606079102,1
+bottle,169,PaDiM,test/contamination/002.png,contamination,5.893940448760986,1
+bottle,169,PaDiM,test/contamination/003.png,contamination,3.8445751667022705,1
+bottle,169,PaDiM,test/contamination/004.png,contamination,4.211856365203857,1
+bottle,169,PaDiM,test/contamination/005.png,contamination,7.31973934173584,1
+bottle,169,PaDiM,test/contamination/006.png,contamination,6.142492771148682,1
+bottle,169,PaDiM,test/contamination/007.png,contamination,11.381361961364746,1
+bottle,169,PaDiM,test/contamination/008.png,contamination,5.028156757354736,1
+bottle,169,PaDiM,test/contamination/009.png,contamination,4.891830921173096,1
+bottle,169,PaDiM,test/contamination/010.png,contamination,5.153308868408203,1
+bottle,169,PaDiM,test/contamination/011.png,contamination,5.039281368255615,1
+bottle,169,PaDiM,test/contamination/012.png,contamination,4.729657173156738,1
+bottle,169,PaDiM,test/contamination/013.png,contamination,7.952917098999023,1
+bottle,169,PaDiM,test/contamination/014.png,contamination,6.621313095092773,1
+bottle,169,PaDiM,test/contamination/015.png,contamination,6.847314357757568,1
+bottle,169,PaDiM,test/contamination/016.png,contamination,4.227380752563477,1
+bottle,169,PaDiM,test/contamination/017.png,contamination,8.813926696777344,1
+bottle,169,PaDiM,test/contamination/018.png,contamination,8.049675941467285,1
+bottle,169,PaDiM,test/contamination/019.png,contamination,3.8773715496063232,1
+bottle,169,PaDiM,test/contamination/020.png,contamination,5.427611827850342,1
+bottle,169,PaDiM,test/good/000.png,good,2.7879672050476074,0
+bottle,169,PaDiM,test/good/001.png,good,2.306440830230713,0
+bottle,169,PaDiM,test/good/002.png,good,3.0815165042877197,0
+bottle,169,PaDiM,test/good/003.png,good,2.308871269226074,0
+bottle,169,PaDiM,test/good/004.png,good,2.2147488594055176,0
+bottle,169,PaDiM,test/good/005.png,good,2.246666669845581,0
+bottle,169,PaDiM,test/good/006.png,good,4.284667015075684,1
+bottle,169,PaDiM,test/good/007.png,good,2.6931819915771484,0
+bottle,169,PaDiM,test/good/008.png,good,2.5801353454589844,0
+bottle,169,PaDiM,test/good/009.png,good,2.9976956844329834,0
+bottle,169,PaDiM,test/good/010.png,good,2.956270217895508,0
+bottle,169,PaDiM,test/good/011.png,good,2.452545642852783,0
+bottle,169,PaDiM,test/good/012.png,good,2.6757373809814453,0
+bottle,169,PaDiM,test/good/013.png,good,2.234670877456665,0
+bottle,169,PaDiM,test/good/014.png,good,2.3442881107330322,0
+bottle,169,PaDiM,test/good/015.png,good,2.9057836532592773,0
+bottle,169,PaDiM,test/good/016.png,good,2.800708532333374,0
+bottle,169,PaDiM,test/good/017.png,good,2.7920069694519043,0
+bottle,169,PaDiM,test/good/018.png,good,3.027214527130127,0
+bottle,169,PaDiM,test/good/019.png,good,2.9647409915924072,0
+carpet,10,RGB template,test/color/000.png,color,0.22794699668884277,1
+carpet,10,RGB template,test/color/001.png,color,0.14860208332538605,1
+carpet,10,RGB template,test/color/002.png,color,0.13900025188922882,0
+carpet,10,RGB template,test/color/003.png,color,0.1396947205066681,0
+carpet,10,RGB template,test/color/004.png,color,0.17159608006477356,1
+carpet,10,RGB template,test/color/005.png,color,0.13855679333209991,0
+carpet,10,RGB template,test/color/006.png,color,0.12620246410369873,0
+carpet,10,RGB template,test/color/007.png,color,0.15088580548763275,1
+carpet,10,RGB template,test/color/008.png,color,0.20900174975395203,1
+carpet,10,RGB template,test/color/009.png,color,0.15151691436767578,1
+carpet,10,RGB template,test/color/010.png,color,0.15436917543411255,1
+carpet,10,RGB template,test/color/011.png,color,0.12537015974521637,0
+carpet,10,RGB template,test/color/012.png,color,0.12751713395118713,0
+carpet,10,RGB template,test/color/013.png,color,0.13509345054626465,0
+carpet,10,RGB template,test/color/014.png,color,0.12835057079792023,0
+carpet,10,RGB template,test/color/015.png,color,0.1333930790424347,0
+carpet,10,RGB template,test/color/016.png,color,0.12747745215892792,0
+carpet,10,RGB template,test/color/017.png,color,0.1253507435321808,0
+carpet,10,RGB template,test/color/018.png,color,0.12932872772216797,0
+carpet,10,RGB template,test/cut/000.png,cut,0.13270530104637146,0
+carpet,10,RGB template,test/cut/001.png,cut,0.1235906183719635,0
+carpet,10,RGB template,test/cut/002.png,cut,0.11790493875741959,0
+carpet,10,RGB template,test/cut/003.png,cut,0.11538629233837128,0
+carpet,10,RGB template,test/cut/004.png,cut,0.11781925708055496,0
+carpet,10,RGB template,test/cut/005.png,cut,0.11554740369319916,0
+carpet,10,RGB template,test/cut/006.png,cut,0.12267964333295822,0
+carpet,10,RGB template,test/cut/007.png,cut,0.12198813259601593,0
+carpet,10,RGB template,test/cut/008.png,cut,0.11582955718040466,0
+carpet,10,RGB template,test/cut/009.png,cut,0.11596590280532837,0
+carpet,10,RGB template,test/cut/010.png,cut,0.11372464150190353,0
+carpet,10,RGB template,test/cut/011.png,cut,0.11696656048297882,0
+carpet,10,RGB template,test/cut/012.png,cut,0.1280377358198166,0
+carpet,10,RGB template,test/cut/013.png,cut,0.11848147958517075,0
+carpet,10,RGB template,test/cut/014.png,cut,0.14047975838184357,0
+carpet,10,RGB template,test/cut/015.png,cut,0.1505388617515564,1
+carpet,10,RGB template,test/cut/016.png,cut,0.12850256264209747,0
+carpet,10,RGB template,test/good/000.png,good,0.1228104680776596,0
+carpet,10,RGB template,test/good/001.png,good,0.12031660974025726,0
+carpet,10,RGB template,test/good/002.png,good,0.11959417909383774,0
+carpet,10,RGB template,test/good/003.png,good,0.11606275290250778,0
+carpet,10,RGB template,test/good/004.png,good,0.11766956001520157,0
+carpet,10,RGB template,test/good/005.png,good,0.11962354928255081,0
+carpet,10,RGB template,test/good/006.png,good,0.1173013374209404,0
+carpet,10,RGB template,test/good/007.png,good,0.1207798570394516,0
+carpet,10,RGB template,test/good/008.png,good,0.13506348431110382,0
+carpet,10,RGB template,test/good/009.png,good,0.1267862766981125,0
+carpet,10,RGB template,test/good/010.png,good,0.1279057413339615,0
+carpet,10,RGB template,test/good/011.png,good,0.13199427723884583,0
+carpet,10,RGB template,test/good/012.png,good,0.1298636794090271,0
+carpet,10,RGB template,test/good/013.png,good,0.1344892829656601,0
+carpet,10,RGB template,test/good/014.png,good,0.1383274495601654,0
+carpet,10,RGB template,test/good/015.png,good,0.12606537342071533,0
+carpet,10,RGB template,test/good/016.png,good,0.13521675765514374,0
+carpet,10,RGB template,test/good/017.png,good,0.136243999004364,0
+carpet,10,RGB template,test/good/018.png,good,0.12233918905258179,0
+carpet,10,RGB template,test/good/019.png,good,0.12684525549411774,0
+carpet,10,RGB template,test/good/020.png,good,0.1279686987400055,0
+carpet,10,RGB template,test/good/021.png,good,0.12443277984857559,0
+carpet,10,RGB template,test/good/022.png,good,0.12265881150960922,0
+carpet,10,RGB template,test/good/023.png,good,0.12338379770517349,0
+carpet,10,RGB template,test/good/024.png,good,0.12698416411876678,0
+carpet,10,RGB template,test/good/025.png,good,0.1226092278957367,0
+carpet,10,RGB template,test/good/026.png,good,0.12730802595615387,0
+carpet,10,RGB template,test/good/027.png,good,0.1284496784210205,0
+carpet,10,RGB template,test/hole/000.png,hole,0.12131015956401825,0
+carpet,10,RGB template,test/hole/001.png,hole,0.1210651844739914,0
+carpet,10,RGB template,test/hole/002.png,hole,0.12209691107273102,0
+carpet,10,RGB template,test/hole/003.png,hole,0.12315231561660767,0
+carpet,10,RGB template,test/hole/004.png,hole,0.12052382528781891,0
+carpet,10,RGB template,test/hole/005.png,hole,0.1184602603316307,0
+carpet,10,RGB template,test/hole/006.png,hole,0.12405577301979065,0
+carpet,10,RGB template,test/hole/007.png,hole,0.12690959870815277,0
+carpet,10,RGB template,test/hole/008.png,hole,0.13559108972549438,0
+carpet,10,RGB template,test/hole/009.png,hole,0.14118164777755737,0
+carpet,10,RGB template,test/hole/010.png,hole,0.13169731199741364,0
+carpet,10,RGB template,test/hole/011.png,hole,0.13872168958187103,0
+carpet,10,RGB template,test/hole/012.png,hole,0.13185276091098785,0
+carpet,10,RGB template,test/hole/013.png,hole,0.12254670262336731,0
+carpet,10,RGB template,test/hole/014.png,hole,0.12813863158226013,0
+carpet,10,RGB template,test/hole/015.png,hole,0.11980950832366943,0
+carpet,10,RGB template,test/hole/016.png,hole,0.12244748324155807,0
+carpet,10,RGB template,test/metal_contamination/000.png,metal_contamination,0.11462816596031189,0
+carpet,10,RGB template,test/metal_contamination/001.png,metal_contamination,0.1156415194272995,0
+carpet,10,RGB template,test/metal_contamination/002.png,metal_contamination,0.12165608257055283,0
+carpet,10,RGB template,test/metal_contamination/003.png,metal_contamination,0.11772864311933517,0
+carpet,10,RGB template,test/metal_contamination/004.png,metal_contamination,0.1169571578502655,0
+carpet,10,RGB template,test/metal_contamination/005.png,metal_contamination,0.11274256557226181,0
+carpet,10,RGB template,test/metal_contamination/006.png,metal_contamination,0.12099017947912216,0
+carpet,10,RGB template,test/metal_contamination/007.png,metal_contamination,0.1114543154835701,0
+carpet,10,RGB template,test/metal_contamination/008.png,metal_contamination,0.11420357972383499,0
+carpet,10,RGB template,test/metal_contamination/009.png,metal_contamination,0.11206428706645966,0
+carpet,10,RGB template,test/metal_contamination/010.png,metal_contamination,0.11034172773361206,0
+carpet,10,RGB template,test/metal_contamination/011.png,metal_contamination,0.11248083412647247,0
+carpet,10,RGB template,test/metal_contamination/012.png,metal_contamination,0.11558502912521362,0
+carpet,10,RGB template,test/metal_contamination/013.png,metal_contamination,0.12345586717128754,0
+carpet,10,RGB template,test/metal_contamination/014.png,metal_contamination,0.11062734574079514,0
+carpet,10,RGB template,test/metal_contamination/015.png,metal_contamination,0.11918866634368896,0
+carpet,10,RGB template,test/metal_contamination/016.png,metal_contamination,0.12364175170660019,0
+carpet,10,RGB template,test/thread/000.png,thread,0.1208186149597168,0
+carpet,10,RGB template,test/thread/001.png,thread,0.11909638345241547,0
+carpet,10,RGB template,test/thread/002.png,thread,0.11946983635425568,0
+carpet,10,RGB template,test/thread/003.png,thread,0.1161355972290039,0
+carpet,10,RGB template,test/thread/004.png,thread,0.12438077479600906,0
+carpet,10,RGB template,test/thread/005.png,thread,0.1308535784482956,0
+carpet,10,RGB template,test/thread/006.png,thread,0.12146815657615662,0
+carpet,10,RGB template,test/thread/007.png,thread,0.12198502570390701,0
+carpet,10,RGB template,test/thread/008.png,thread,0.17531909048557281,1
+carpet,10,RGB template,test/thread/009.png,thread,0.11862760782241821,0
+carpet,10,RGB template,test/thread/010.png,thread,0.12743109464645386,0
+carpet,10,RGB template,test/thread/011.png,thread,0.1203826442360878,0
+carpet,10,RGB template,test/thread/012.png,thread,0.133553609251976,0
+carpet,10,RGB template,test/thread/013.png,thread,0.12665967643260956,0
+carpet,10,RGB template,test/thread/014.png,thread,0.12070934474468231,0
+carpet,10,RGB template,test/thread/015.png,thread,0.11965104192495346,0
+carpet,10,RGB template,test/thread/016.png,thread,0.11862581223249435,0
+carpet,10,RGB template,test/thread/017.png,thread,0.12967029213905334,0
+carpet,10,RGB template,test/thread/018.png,thread,0.11872649937868118,0
+carpet,10,PaDiM,test/color/000.png,color,4.091285705566406,1
+carpet,10,PaDiM,test/color/001.png,color,4.140848636627197,1
+carpet,10,PaDiM,test/color/002.png,color,3.5059192180633545,1
+carpet,10,PaDiM,test/color/003.png,color,3.5789642333984375,1
+carpet,10,PaDiM,test/color/004.png,color,4.414612770080566,1
+carpet,10,PaDiM,test/color/005.png,color,3.7100019454956055,1
+carpet,10,PaDiM,test/color/006.png,color,3.3258779048919678,1
+carpet,10,PaDiM,test/color/007.png,color,3.662804365158081,1
+carpet,10,PaDiM,test/color/008.png,color,4.480753421783447,1
+carpet,10,PaDiM,test/color/009.png,color,4.374931812286377,1
+carpet,10,PaDiM,test/color/010.png,color,3.623418092727661,1
+carpet,10,PaDiM,test/color/011.png,color,3.8279340267181396,1
+carpet,10,PaDiM,test/color/012.png,color,3.7960169315338135,1
+carpet,10,PaDiM,test/color/013.png,color,4.4310622215271,1
+carpet,10,PaDiM,test/color/014.png,color,3.056960105895996,0
+carpet,10,PaDiM,test/color/015.png,color,3.6931281089782715,1
+carpet,10,PaDiM,test/color/016.png,color,3.7425339221954346,1
+carpet,10,PaDiM,test/color/017.png,color,3.0710713863372803,0
+carpet,10,PaDiM,test/color/018.png,color,3.8568339347839355,1
+carpet,10,PaDiM,test/cut/000.png,cut,5.740740776062012,1
+carpet,10,PaDiM,test/cut/001.png,cut,4.9330549240112305,1
+carpet,10,PaDiM,test/cut/002.png,cut,4.275623321533203,1
+carpet,10,PaDiM,test/cut/003.png,cut,4.578641891479492,1
+carpet,10,PaDiM,test/cut/004.png,cut,3.784975290298462,1
+carpet,10,PaDiM,test/cut/005.png,cut,4.475249767303467,1
+carpet,10,PaDiM,test/cut/006.png,cut,4.868045806884766,1
+carpet,10,PaDiM,test/cut/007.png,cut,3.1944174766540527,0
+carpet,10,PaDiM,test/cut/008.png,cut,3.3116676807403564,1
+carpet,10,PaDiM,test/cut/009.png,cut,5.254151344299316,1
+carpet,10,PaDiM,test/cut/010.png,cut,3.6720128059387207,1
+carpet,10,PaDiM,test/cut/011.png,cut,5.79789400100708,1
+carpet,10,PaDiM,test/cut/012.png,cut,5.422842025756836,1
+carpet,10,PaDiM,test/cut/013.png,cut,4.194046497344971,1
+carpet,10,PaDiM,test/cut/014.png,cut,5.754471302032471,1
+carpet,10,PaDiM,test/cut/015.png,cut,5.466472625732422,1
+carpet,10,PaDiM,test/cut/016.png,cut,3.9538915157318115,1
+carpet,10,PaDiM,test/good/000.png,good,2.7774856090545654,0
+carpet,10,PaDiM,test/good/001.png,good,2.9508278369903564,0
+carpet,10,PaDiM,test/good/002.png,good,2.948864221572876,0
+carpet,10,PaDiM,test/good/003.png,good,3.0473334789276123,0
+carpet,10,PaDiM,test/good/004.png,good,3.0916385650634766,0
+carpet,10,PaDiM,test/good/005.png,good,2.926879405975342,0
+carpet,10,PaDiM,test/good/006.png,good,3.1251142024993896,0
+carpet,10,PaDiM,test/good/007.png,good,2.9723501205444336,0
+carpet,10,PaDiM,test/good/008.png,good,3.044591188430786,0
+carpet,10,PaDiM,test/good/009.png,good,3.109220027923584,0
+carpet,10,PaDiM,test/good/010.png,good,2.7826945781707764,0
+carpet,10,PaDiM,test/good/011.png,good,2.9519221782684326,0
+carpet,10,PaDiM,test/good/012.png,good,2.9647884368896484,0
+carpet,10,PaDiM,test/good/013.png,good,3.0568389892578125,0
+carpet,10,PaDiM,test/good/014.png,good,3.0204107761383057,0
+carpet,10,PaDiM,test/good/015.png,good,2.9642953872680664,0
+carpet,10,PaDiM,test/good/016.png,good,3.0559988021850586,0
+carpet,10,PaDiM,test/good/017.png,good,2.9222300052642822,0
+carpet,10,PaDiM,test/good/018.png,good,2.855929136276245,0
+carpet,10,PaDiM,test/good/019.png,good,3.6801180839538574,1
+carpet,10,PaDiM,test/good/020.png,good,2.821336269378662,0
+carpet,10,PaDiM,test/good/021.png,good,2.898782730102539,0
+carpet,10,PaDiM,test/good/022.png,good,2.9057281017303467,0
+carpet,10,PaDiM,test/good/023.png,good,2.812565326690674,0
+carpet,10,PaDiM,test/good/024.png,good,2.8796117305755615,0
+carpet,10,PaDiM,test/good/025.png,good,2.9869251251220703,0
+carpet,10,PaDiM,test/good/026.png,good,3.2278735637664795,0
+carpet,10,PaDiM,test/good/027.png,good,2.7219583988189697,0
+carpet,10,PaDiM,test/hole/000.png,hole,3.5305728912353516,1
+carpet,10,PaDiM,test/hole/001.png,hole,2.733506202697754,0
+carpet,10,PaDiM,test/hole/002.png,hole,3.6028292179107666,1
+carpet,10,PaDiM,test/hole/003.png,hole,4.902009963989258,1
+carpet,10,PaDiM,test/hole/004.png,hole,5.115391731262207,1
+carpet,10,PaDiM,test/hole/005.png,hole,6.067843914031982,1
+carpet,10,PaDiM,test/hole/006.png,hole,4.7876763343811035,1
+carpet,10,PaDiM,test/hole/007.png,hole,7.195119857788086,1
+carpet,10,PaDiM,test/hole/008.png,hole,5.006707668304443,1
+carpet,10,PaDiM,test/hole/009.png,hole,4.620948791503906,1
+carpet,10,PaDiM,test/hole/010.png,hole,5.543665885925293,1
+carpet,10,PaDiM,test/hole/011.png,hole,4.906515598297119,1
+carpet,10,PaDiM,test/hole/012.png,hole,3.274338483810425,1
+carpet,10,PaDiM,test/hole/013.png,hole,4.217441558837891,1
+carpet,10,PaDiM,test/hole/014.png,hole,6.19790506362915,1
+carpet,10,PaDiM,test/hole/015.png,hole,5.572387218475342,1
+carpet,10,PaDiM,test/hole/016.png,hole,4.4227776527404785,1
+carpet,10,PaDiM,test/metal_contamination/000.png,metal_contamination,2.960479736328125,0
+carpet,10,PaDiM,test/metal_contamination/001.png,metal_contamination,2.803074359893799,0
+carpet,10,PaDiM,test/metal_contamination/002.png,metal_contamination,3.392801523208618,1
+carpet,10,PaDiM,test/metal_contamination/003.png,metal_contamination,3.643620729446411,1
+carpet,10,PaDiM,test/metal_contamination/004.png,metal_contamination,4.3231682777404785,1
+carpet,10,PaDiM,test/metal_contamination/005.png,metal_contamination,5.162476539611816,1
+carpet,10,PaDiM,test/metal_contamination/006.png,metal_contamination,4.229185581207275,1
+carpet,10,PaDiM,test/metal_contamination/007.png,metal_contamination,4.640304088592529,1
+carpet,10,PaDiM,test/metal_contamination/008.png,metal_contamination,5.249485015869141,1
+carpet,10,PaDiM,test/metal_contamination/009.png,metal_contamination,3.4873130321502686,1
+carpet,10,PaDiM,test/metal_contamination/010.png,metal_contamination,4.326934337615967,1
+carpet,10,PaDiM,test/metal_contamination/011.png,metal_contamination,3.8231077194213867,1
+carpet,10,PaDiM,test/metal_contamination/012.png,metal_contamination,3.866877317428589,1
+carpet,10,PaDiM,test/metal_contamination/013.png,metal_contamination,5.316781044006348,1
+carpet,10,PaDiM,test/metal_contamination/014.png,metal_contamination,3.01867413520813,0
+carpet,10,PaDiM,test/metal_contamination/015.png,metal_contamination,3.2259390354156494,0
+carpet,10,PaDiM,test/metal_contamination/016.png,metal_contamination,2.8337509632110596,0
+carpet,10,PaDiM,test/thread/000.png,thread,5.108470439910889,1
+carpet,10,PaDiM,test/thread/001.png,thread,2.917409896850586,0
+carpet,10,PaDiM,test/thread/002.png,thread,3.9357593059539795,1
+carpet,10,PaDiM,test/thread/003.png,thread,4.296885967254639,1
+carpet,10,PaDiM,test/thread/004.png,thread,4.648751258850098,1
+carpet,10,PaDiM,test/thread/005.png,thread,8.438254356384277,1
+carpet,10,PaDiM,test/thread/006.png,thread,5.972663402557373,1
+carpet,10,PaDiM,test/thread/007.png,thread,4.520145416259766,1
+carpet,10,PaDiM,test/thread/008.png,thread,6.722091197967529,1
+carpet,10,PaDiM,test/thread/009.png,thread,3.1918063163757324,0
+carpet,10,PaDiM,test/thread/010.png,thread,4.214340686798096,1
+carpet,10,PaDiM,test/thread/011.png,thread,3.6303083896636963,1
+carpet,10,PaDiM,test/thread/012.png,thread,5.35687780380249,1
+carpet,10,PaDiM,test/thread/013.png,thread,6.034645080566406,1
+carpet,10,PaDiM,test/thread/014.png,thread,3.3141698837280273,1
+carpet,10,PaDiM,test/thread/015.png,thread,2.8662638664245605,0
+carpet,10,PaDiM,test/thread/016.png,thread,4.2892584800720215,1
+carpet,10,PaDiM,test/thread/017.png,thread,6.959850788116455,1
+carpet,10,PaDiM,test/thread/018.png,thread,2.8521735668182373,0
+carpet,30,RGB template,test/color/000.png,color,0.22102846205234528,1
+carpet,30,RGB template,test/color/001.png,color,0.14550194144248962,1
+carpet,30,RGB template,test/color/002.png,color,0.1327487826347351,0
+carpet,30,RGB template,test/color/003.png,color,0.13478638231754303,0
+carpet,30,RGB template,test/color/004.png,color,0.16917824745178223,1
+carpet,30,RGB template,test/color/005.png,color,0.1334713101387024,0
+carpet,30,RGB template,test/color/006.png,color,0.1233983039855957,0
+carpet,30,RGB template,test/color/007.png,color,0.15145815908908844,1
+carpet,30,RGB template,test/color/008.png,color,0.2057361751794815,1
+carpet,30,RGB template,test/color/009.png,color,0.1485176682472229,1
+carpet,30,RGB template,test/color/010.png,color,0.15197007358074188,1
+carpet,30,RGB template,test/color/011.png,color,0.12157058715820312,0
+carpet,30,RGB template,test/color/012.png,color,0.12204619497060776,0
+carpet,30,RGB template,test/color/013.png,color,0.13156628608703613,0
+carpet,30,RGB template,test/color/014.png,color,0.12601026892662048,0
+carpet,30,RGB template,test/color/015.png,color,0.1349237561225891,0
+carpet,30,RGB template,test/color/016.png,color,0.128810852766037,0
+carpet,30,RGB template,test/color/017.png,color,0.1208750307559967,0
+carpet,30,RGB template,test/color/018.png,color,0.1255975067615509,0
+carpet,30,RGB template,test/cut/000.png,cut,0.12926442921161652,0
+carpet,30,RGB template,test/cut/001.png,cut,0.11565081775188446,0
+carpet,30,RGB template,test/cut/002.png,cut,0.1146247535943985,0
+carpet,30,RGB template,test/cut/003.png,cut,0.11305756121873856,0
+carpet,30,RGB template,test/cut/004.png,cut,0.1122526228427887,0
+carpet,30,RGB template,test/cut/005.png,cut,0.11511380970478058,0
+carpet,30,RGB template,test/cut/006.png,cut,0.11595387756824493,0
+carpet,30,RGB template,test/cut/007.png,cut,0.11878199875354767,0
+carpet,30,RGB template,test/cut/008.png,cut,0.11564324796199799,0
+carpet,30,RGB template,test/cut/009.png,cut,0.11289317160844803,0
+carpet,30,RGB template,test/cut/010.png,cut,0.10997768491506577,0
+carpet,30,RGB template,test/cut/011.png,cut,0.11548469215631485,0
+carpet,30,RGB template,test/cut/012.png,cut,0.12683488428592682,0
+carpet,30,RGB template,test/cut/013.png,cut,0.11589924991130829,0
+carpet,30,RGB template,test/cut/014.png,cut,0.13375180959701538,0
+carpet,30,RGB template,test/cut/015.png,cut,0.14829285442829132,1
+carpet,30,RGB template,test/cut/016.png,cut,0.13213475048542023,0
+carpet,30,RGB template,test/good/000.png,good,0.1201445683836937,0
+carpet,30,RGB template,test/good/001.png,good,0.11597105115652084,0
+carpet,30,RGB template,test/good/002.png,good,0.11658556759357452,0
+carpet,30,RGB template,test/good/003.png,good,0.11373960971832275,0
+carpet,30,RGB template,test/good/004.png,good,0.11686664074659348,0
+carpet,30,RGB template,test/good/005.png,good,0.1159968301653862,0
+carpet,30,RGB template,test/good/006.png,good,0.11894276738166809,0
+carpet,30,RGB template,test/good/007.png,good,0.11849542707204819,0
+carpet,30,RGB template,test/good/008.png,good,0.13630585372447968,0
+carpet,30,RGB template,test/good/009.png,good,0.12565141916275024,0
+carpet,30,RGB template,test/good/010.png,good,0.13006053864955902,0
+carpet,30,RGB template,test/good/011.png,good,0.13797315955162048,1
+carpet,30,RGB template,test/good/012.png,good,0.1287897378206253,0
+carpet,30,RGB template,test/good/013.png,good,0.13130205869674683,0
+carpet,30,RGB template,test/good/014.png,good,0.1383165419101715,1
+carpet,30,RGB template,test/good/015.png,good,0.1246909350156784,0
+carpet,30,RGB template,test/good/016.png,good,0.12808577716350555,0
+carpet,30,RGB template,test/good/017.png,good,0.1283561736345291,0
+carpet,30,RGB template,test/good/018.png,good,0.12834778428077698,0
+carpet,30,RGB template,test/good/019.png,good,0.12018203735351562,0
+carpet,30,RGB template,test/good/020.png,good,0.12323828786611557,0
+carpet,30,RGB template,test/good/021.png,good,0.1243765726685524,0
+carpet,30,RGB template,test/good/022.png,good,0.12278346717357635,0
+carpet,30,RGB template,test/good/023.png,good,0.1221560388803482,0
+carpet,30,RGB template,test/good/024.png,good,0.11953852325677872,0
+carpet,30,RGB template,test/good/025.png,good,0.122486412525177,0
+carpet,30,RGB template,test/good/026.png,good,0.1252424120903015,0
+carpet,30,RGB template,test/good/027.png,good,0.12024935334920883,0
+carpet,30,RGB template,test/hole/000.png,hole,0.11893980950117111,0
+carpet,30,RGB template,test/hole/001.png,hole,0.11409752815961838,0
+carpet,30,RGB template,test/hole/002.png,hole,0.11753454059362411,0
+carpet,30,RGB template,test/hole/003.png,hole,0.12102540582418442,0
+carpet,30,RGB template,test/hole/004.png,hole,0.11848188936710358,0
+carpet,30,RGB template,test/hole/005.png,hole,0.11747933179140091,0
+carpet,30,RGB template,test/hole/006.png,hole,0.1208658516407013,0
+carpet,30,RGB template,test/hole/007.png,hole,0.12485086172819138,0
+carpet,30,RGB template,test/hole/008.png,hole,0.1304575651884079,0
+carpet,30,RGB template,test/hole/009.png,hole,0.14110325276851654,1
+carpet,30,RGB template,test/hole/010.png,hole,0.13337595760822296,0
+carpet,30,RGB template,test/hole/011.png,hole,0.13286155462265015,0
+carpet,30,RGB template,test/hole/012.png,hole,0.12592600286006927,0
+carpet,30,RGB template,test/hole/013.png,hole,0.12050463259220123,0
+carpet,30,RGB template,test/hole/014.png,hole,0.12441349774599075,0
+carpet,30,RGB template,test/hole/015.png,hole,0.11686570197343826,0
+carpet,30,RGB template,test/hole/016.png,hole,0.11830082535743713,0
+carpet,30,RGB template,test/metal_contamination/000.png,metal_contamination,0.1094958707690239,0
+carpet,30,RGB template,test/metal_contamination/001.png,metal_contamination,0.11426576972007751,0
+carpet,30,RGB template,test/metal_contamination/002.png,metal_contamination,0.12025918811559677,0
+carpet,30,RGB template,test/metal_contamination/003.png,metal_contamination,0.11399852484464645,0
+carpet,30,RGB template,test/metal_contamination/004.png,metal_contamination,0.11478361487388611,0
+carpet,30,RGB template,test/metal_contamination/005.png,metal_contamination,0.1071489080786705,0
+carpet,30,RGB template,test/metal_contamination/006.png,metal_contamination,0.11059361696243286,0
+carpet,30,RGB template,test/metal_contamination/007.png,metal_contamination,0.10761737823486328,0
+carpet,30,RGB template,test/metal_contamination/008.png,metal_contamination,0.10618927329778671,0
+carpet,30,RGB template,test/metal_contamination/009.png,metal_contamination,0.11588647961616516,0
+carpet,30,RGB template,test/metal_contamination/010.png,metal_contamination,0.10808788239955902,0
+carpet,30,RGB template,test/metal_contamination/011.png,metal_contamination,0.10728583484888077,0
+carpet,30,RGB template,test/metal_contamination/012.png,metal_contamination,0.10827649384737015,0
+carpet,30,RGB template,test/metal_contamination/013.png,metal_contamination,0.1148112490773201,0
+carpet,30,RGB template,test/metal_contamination/014.png,metal_contamination,0.11348296701908112,0
+carpet,30,RGB template,test/metal_contamination/015.png,metal_contamination,0.11446007341146469,0
+carpet,30,RGB template,test/metal_contamination/016.png,metal_contamination,0.11490476131439209,0
+carpet,30,RGB template,test/thread/000.png,thread,0.11649692058563232,0
+carpet,30,RGB template,test/thread/001.png,thread,0.116740882396698,0
+carpet,30,RGB template,test/thread/002.png,thread,0.12015169858932495,0
+carpet,30,RGB template,test/thread/003.png,thread,0.11939303576946259,0
+carpet,30,RGB template,test/thread/004.png,thread,0.12179499864578247,0
+carpet,30,RGB template,test/thread/005.png,thread,0.12894657254219055,0
+carpet,30,RGB template,test/thread/006.png,thread,0.1210835799574852,0
+carpet,30,RGB template,test/thread/007.png,thread,0.12105175852775574,0
+carpet,30,RGB template,test/thread/008.png,thread,0.1721377670764923,1
+carpet,30,RGB template,test/thread/009.png,thread,0.11747266352176666,0
+carpet,30,RGB template,test/thread/010.png,thread,0.12209953367710114,0
+carpet,30,RGB template,test/thread/011.png,thread,0.11588630825281143,0
+carpet,30,RGB template,test/thread/012.png,thread,0.1257980763912201,0
+carpet,30,RGB template,test/thread/013.png,thread,0.126151904463768,0
+carpet,30,RGB template,test/thread/014.png,thread,0.11098858714103699,0
+carpet,30,RGB template,test/thread/015.png,thread,0.11685293167829514,0
+carpet,30,RGB template,test/thread/016.png,thread,0.11840031296014786,0
+carpet,30,RGB template,test/thread/017.png,thread,0.126188263297081,0
+carpet,30,RGB template,test/thread/018.png,thread,0.11811965703964233,0
+carpet,30,PaDiM,test/color/000.png,color,4.044506072998047,1
+carpet,30,PaDiM,test/color/001.png,color,4.014521598815918,1
+carpet,30,PaDiM,test/color/002.png,color,3.2432830333709717,1
+carpet,30,PaDiM,test/color/003.png,color,3.4168953895568848,1
+carpet,30,PaDiM,test/color/004.png,color,4.148800849914551,1
+carpet,30,PaDiM,test/color/005.png,color,3.567690849304199,1
+carpet,30,PaDiM,test/color/006.png,color,3.236053228378296,1
+carpet,30,PaDiM,test/color/007.png,color,3.6311545372009277,1
+carpet,30,PaDiM,test/color/008.png,color,4.399554252624512,1
+carpet,30,PaDiM,test/color/009.png,color,4.0919389724731445,1
+carpet,30,PaDiM,test/color/010.png,color,3.3450748920440674,1
+carpet,30,PaDiM,test/color/011.png,color,3.7343785762786865,1
+carpet,30,PaDiM,test/color/012.png,color,3.6394829750061035,1
+carpet,30,PaDiM,test/color/013.png,color,4.368654251098633,1
+carpet,30,PaDiM,test/color/014.png,color,2.8920738697052,0
+carpet,30,PaDiM,test/color/015.png,color,3.576925754547119,1
+carpet,30,PaDiM,test/color/016.png,color,3.6349151134490967,1
+carpet,30,PaDiM,test/color/017.png,color,2.8890018463134766,0
+carpet,30,PaDiM,test/color/018.png,color,3.639988899230957,1
+carpet,30,PaDiM,test/cut/000.png,cut,5.567324638366699,1
+carpet,30,PaDiM,test/cut/001.png,cut,4.863260746002197,1
+carpet,30,PaDiM,test/cut/002.png,cut,4.096602916717529,1
+carpet,30,PaDiM,test/cut/003.png,cut,4.619057655334473,1
+carpet,30,PaDiM,test/cut/004.png,cut,3.6027636528015137,1
+carpet,30,PaDiM,test/cut/005.png,cut,4.325608253479004,1
+carpet,30,PaDiM,test/cut/006.png,cut,4.880964756011963,1
+carpet,30,PaDiM,test/cut/007.png,cut,3.062185525894165,1
+carpet,30,PaDiM,test/cut/008.png,cut,3.211806058883667,1
+carpet,30,PaDiM,test/cut/009.png,cut,5.184696674346924,1
+carpet,30,PaDiM,test/cut/010.png,cut,3.575615167617798,1
+carpet,30,PaDiM,test/cut/011.png,cut,5.8575053215026855,1
+carpet,30,PaDiM,test/cut/012.png,cut,5.259161949157715,1
+carpet,30,PaDiM,test/cut/013.png,cut,4.193852424621582,1
+carpet,30,PaDiM,test/cut/014.png,cut,5.655412197113037,1
+carpet,30,PaDiM,test/cut/015.png,cut,5.30288553237915,1
+carpet,30,PaDiM,test/cut/016.png,cut,3.787640333175659,1
+carpet,30,PaDiM,test/good/000.png,good,2.6370301246643066,0
+carpet,30,PaDiM,test/good/001.png,good,2.828678607940674,0
+carpet,30,PaDiM,test/good/002.png,good,2.793133497238159,0
+carpet,30,PaDiM,test/good/003.png,good,2.784348249435425,0
+carpet,30,PaDiM,test/good/004.png,good,2.8744046688079834,0
+carpet,30,PaDiM,test/good/005.png,good,2.798123359680176,0
+carpet,30,PaDiM,test/good/006.png,good,2.838587760925293,0
+carpet,30,PaDiM,test/good/007.png,good,2.8277461528778076,0
+carpet,30,PaDiM,test/good/008.png,good,2.8528378009796143,0
+carpet,30,PaDiM,test/good/009.png,good,2.9231886863708496,0
+carpet,30,PaDiM,test/good/010.png,good,2.744490623474121,0
+carpet,30,PaDiM,test/good/011.png,good,2.8784127235412598,0
+carpet,30,PaDiM,test/good/012.png,good,2.7855982780456543,0
+carpet,30,PaDiM,test/good/013.png,good,2.8702213764190674,0
+carpet,30,PaDiM,test/good/014.png,good,2.9236180782318115,0
+carpet,30,PaDiM,test/good/015.png,good,2.8731091022491455,0
+carpet,30,PaDiM,test/good/016.png,good,2.871582269668579,0
+carpet,30,PaDiM,test/good/017.png,good,2.7436623573303223,0
+carpet,30,PaDiM,test/good/018.png,good,2.7030556201934814,0
+carpet,30,PaDiM,test/good/019.png,good,3.3840978145599365,1
+carpet,30,PaDiM,test/good/020.png,good,2.6986448764801025,0
+carpet,30,PaDiM,test/good/021.png,good,2.750598907470703,0
+carpet,30,PaDiM,test/good/022.png,good,2.7975025177001953,0
+carpet,30,PaDiM,test/good/023.png,good,2.713228702545166,0
+carpet,30,PaDiM,test/good/024.png,good,2.6941463947296143,0
+carpet,30,PaDiM,test/good/025.png,good,2.783444881439209,0
+carpet,30,PaDiM,test/good/026.png,good,2.869354486465454,0
+carpet,30,PaDiM,test/good/027.png,good,2.5655810832977295,0
+carpet,30,PaDiM,test/hole/000.png,hole,3.3983941078186035,1
+carpet,30,PaDiM,test/hole/001.png,hole,2.555360794067383,0
+carpet,30,PaDiM,test/hole/002.png,hole,3.4787709712982178,1
+carpet,30,PaDiM,test/hole/003.png,hole,4.862673759460449,1
+carpet,30,PaDiM,test/hole/004.png,hole,5.035019397735596,1
+carpet,30,PaDiM,test/hole/005.png,hole,6.019159317016602,1
+carpet,30,PaDiM,test/hole/006.png,hole,4.737851619720459,1
+carpet,30,PaDiM,test/hole/007.png,hole,7.155959606170654,1
+carpet,30,PaDiM,test/hole/008.png,hole,4.946101665496826,1
+carpet,30,PaDiM,test/hole/009.png,hole,4.56088399887085,1
+carpet,30,PaDiM,test/hole/010.png,hole,5.469459533691406,1
+carpet,30,PaDiM,test/hole/011.png,hole,4.833248138427734,1
+carpet,30,PaDiM,test/hole/012.png,hole,3.1169519424438477,1
+carpet,30,PaDiM,test/hole/013.png,hole,4.169884204864502,1
+carpet,30,PaDiM,test/hole/014.png,hole,6.144326686859131,1
+carpet,30,PaDiM,test/hole/015.png,hole,5.486960411071777,1
+carpet,30,PaDiM,test/hole/016.png,hole,4.292107582092285,1
+carpet,30,PaDiM,test/metal_contamination/000.png,metal_contamination,2.72874116897583,0
+carpet,30,PaDiM,test/metal_contamination/001.png,metal_contamination,2.7075765132904053,0
+carpet,30,PaDiM,test/metal_contamination/002.png,metal_contamination,3.3012351989746094,1
+carpet,30,PaDiM,test/metal_contamination/003.png,metal_contamination,3.413189172744751,1
+carpet,30,PaDiM,test/metal_contamination/004.png,metal_contamination,4.339591026306152,1
+carpet,30,PaDiM,test/metal_contamination/005.png,metal_contamination,5.030621528625488,1
+carpet,30,PaDiM,test/metal_contamination/006.png,metal_contamination,4.130065441131592,1
+carpet,30,PaDiM,test/metal_contamination/007.png,metal_contamination,4.445705413818359,1
+carpet,30,PaDiM,test/metal_contamination/008.png,metal_contamination,5.0964765548706055,1
+carpet,30,PaDiM,test/metal_contamination/009.png,metal_contamination,3.363276243209839,1
+carpet,30,PaDiM,test/metal_contamination/010.png,metal_contamination,4.220655918121338,1
+carpet,30,PaDiM,test/metal_contamination/011.png,metal_contamination,3.747567653656006,1
+carpet,30,PaDiM,test/metal_contamination/012.png,metal_contamination,3.8376262187957764,1
+carpet,30,PaDiM,test/metal_contamination/013.png,metal_contamination,5.2530131340026855,1
+carpet,30,PaDiM,test/metal_contamination/014.png,metal_contamination,2.9231152534484863,0
+carpet,30,PaDiM,test/metal_contamination/015.png,metal_contamination,3.1306567192077637,1
+carpet,30,PaDiM,test/metal_contamination/016.png,metal_contamination,2.658792018890381,0
+carpet,30,PaDiM,test/thread/000.png,thread,4.9490966796875,1
+carpet,30,PaDiM,test/thread/001.png,thread,2.695951223373413,0
+carpet,30,PaDiM,test/thread/002.png,thread,3.9067776203155518,1
+carpet,30,PaDiM,test/thread/003.png,thread,4.288913249969482,1
+carpet,30,PaDiM,test/thread/004.png,thread,4.587917804718018,1
+carpet,30,PaDiM,test/thread/005.png,thread,8.192034721374512,1
+carpet,30,PaDiM,test/thread/006.png,thread,5.727394104003906,1
+carpet,30,PaDiM,test/thread/007.png,thread,4.495845794677734,1
+carpet,30,PaDiM,test/thread/008.png,thread,6.620838642120361,1
+carpet,30,PaDiM,test/thread/009.png,thread,2.958634376525879,0
+carpet,30,PaDiM,test/thread/010.png,thread,4.208590984344482,1
+carpet,30,PaDiM,test/thread/011.png,thread,3.468045473098755,1
+carpet,30,PaDiM,test/thread/012.png,thread,5.319794654846191,1
+carpet,30,PaDiM,test/thread/013.png,thread,5.88256311416626,1
+carpet,30,PaDiM,test/thread/014.png,thread,3.1224207878112793,1
+carpet,30,PaDiM,test/thread/015.png,thread,2.778529644012451,0
+carpet,30,PaDiM,test/thread/016.png,thread,4.228596210479736,1
+carpet,30,PaDiM,test/thread/017.png,thread,6.7093634605407715,1
+carpet,30,PaDiM,test/thread/018.png,thread,2.7325491905212402,0
+carpet,240,RGB template,test/color/000.png,color,0.2179626077413559,1
+carpet,240,RGB template,test/color/001.png,color,0.14262531697750092,1
+carpet,240,RGB template,test/color/002.png,color,0.1322251260280609,0
+carpet,240,RGB template,test/color/003.png,color,0.13085217773914337,0
+carpet,240,RGB template,test/color/004.png,color,0.16650068759918213,1
+carpet,240,RGB template,test/color/005.png,color,0.13039085268974304,0
+carpet,240,RGB template,test/color/006.png,color,0.12085776031017303,0
+carpet,240,RGB template,test/color/007.png,color,0.14829421043395996,1
+carpet,240,RGB template,test/color/008.png,color,0.2045900821685791,1
+carpet,240,RGB template,test/color/009.png,color,0.1478978544473648,1
+carpet,240,RGB template,test/color/010.png,color,0.15095485746860504,1
+carpet,240,RGB template,test/color/011.png,color,0.12056829035282135,0
+carpet,240,RGB template,test/color/012.png,color,0.12228844314813614,0
+carpet,240,RGB template,test/color/013.png,color,0.13046911358833313,0
+carpet,240,RGB template,test/color/014.png,color,0.12593437731266022,0
+carpet,240,RGB template,test/color/015.png,color,0.13444247841835022,0
+carpet,240,RGB template,test/color/016.png,color,0.12502828240394592,0
+carpet,240,RGB template,test/color/017.png,color,0.12124285101890564,0
+carpet,240,RGB template,test/color/018.png,color,0.1239941343665123,0
+carpet,240,RGB template,test/cut/000.png,cut,0.12661442160606384,0
+carpet,240,RGB template,test/cut/001.png,cut,0.11034916341304779,0
+carpet,240,RGB template,test/cut/002.png,cut,0.1108967661857605,0
+carpet,240,RGB template,test/cut/003.png,cut,0.1121319904923439,0
+carpet,240,RGB template,test/cut/004.png,cut,0.11338724195957184,0
+carpet,240,RGB template,test/cut/005.png,cut,0.1102246567606926,0
+carpet,240,RGB template,test/cut/006.png,cut,0.11243931204080582,0
+carpet,240,RGB template,test/cut/007.png,cut,0.11296002566814423,0
+carpet,240,RGB template,test/cut/008.png,cut,0.11135589331388474,0
+carpet,240,RGB template,test/cut/009.png,cut,0.1092652678489685,0
+carpet,240,RGB template,test/cut/010.png,cut,0.1068427637219429,0
+carpet,240,RGB template,test/cut/011.png,cut,0.11370377242565155,0
+carpet,240,RGB template,test/cut/012.png,cut,0.12473943084478378,0
+carpet,240,RGB template,test/cut/013.png,cut,0.11156309396028519,0
+carpet,240,RGB template,test/cut/014.png,cut,0.1293632835149765,0
+carpet,240,RGB template,test/cut/015.png,cut,0.14590953290462494,1
+carpet,240,RGB template,test/cut/016.png,cut,0.13130535185337067,0
+carpet,240,RGB template,test/good/000.png,good,0.11846786737442017,0
+carpet,240,RGB template,test/good/001.png,good,0.11346323043107986,0
+carpet,240,RGB template,test/good/002.png,good,0.11347469687461853,0
+carpet,240,RGB template,test/good/003.png,good,0.11298951506614685,0
+carpet,240,RGB template,test/good/004.png,good,0.11585196107625961,0
+carpet,240,RGB template,test/good/005.png,good,0.11428539454936981,0
+carpet,240,RGB template,test/good/006.png,good,0.11490935832262039,0
+carpet,240,RGB template,test/good/007.png,good,0.11815407872200012,0
+carpet,240,RGB template,test/good/008.png,good,0.1334986537694931,0
+carpet,240,RGB template,test/good/009.png,good,0.12497901171445847,0
+carpet,240,RGB template,test/good/010.png,good,0.12552779912948608,0
+carpet,240,RGB template,test/good/011.png,good,0.1318548023700714,0
+carpet,240,RGB template,test/good/012.png,good,0.12581579387187958,0
+carpet,240,RGB template,test/good/013.png,good,0.12963515520095825,0
+carpet,240,RGB template,test/good/014.png,good,0.13700637221336365,0
+carpet,240,RGB template,test/good/015.png,good,0.12418264895677567,0
+carpet,240,RGB template,test/good/016.png,good,0.12570463120937347,0
+carpet,240,RGB template,test/good/017.png,good,0.12696197628974915,0
+carpet,240,RGB template,test/good/018.png,good,0.12509946525096893,0
+carpet,240,RGB template,test/good/019.png,good,0.12162474542856216,0
+carpet,240,RGB template,test/good/020.png,good,0.11955811828374863,0
+carpet,240,RGB template,test/good/021.png,good,0.1195196658372879,0
+carpet,240,RGB template,test/good/022.png,good,0.11988874524831772,0
+carpet,240,RGB template,test/good/023.png,good,0.12248625606298447,0
+carpet,240,RGB template,test/good/024.png,good,0.12014541774988174,0
+carpet,240,RGB template,test/good/025.png,good,0.12041371315717697,0
+carpet,240,RGB template,test/good/026.png,good,0.1227303072810173,0
+carpet,240,RGB template,test/good/027.png,good,0.1185791864991188,0
+carpet,240,RGB template,test/hole/000.png,hole,0.11698214709758759,0
+carpet,240,RGB template,test/hole/001.png,hole,0.11365072429180145,0
+carpet,240,RGB template,test/hole/002.png,hole,0.11524695158004761,0
+carpet,240,RGB template,test/hole/003.png,hole,0.1200837716460228,0
+carpet,240,RGB template,test/hole/004.png,hole,0.11671557277441025,0
+carpet,240,RGB template,test/hole/005.png,hole,0.11204267293214798,0
+carpet,240,RGB template,test/hole/006.png,hole,0.12019240111112595,0
+carpet,240,RGB template,test/hole/007.png,hole,0.12275785952806473,0
+carpet,240,RGB template,test/hole/008.png,hole,0.1301596760749817,0
+carpet,240,RGB template,test/hole/009.png,hole,0.13772226870059967,0
+carpet,240,RGB template,test/hole/010.png,hole,0.1292228102684021,0
+carpet,240,RGB template,test/hole/011.png,hole,0.13078360259532928,0
+carpet,240,RGB template,test/hole/012.png,hole,0.12314361333847046,0
+carpet,240,RGB template,test/hole/013.png,hole,0.1187087818980217,0
+carpet,240,RGB template,test/hole/014.png,hole,0.1231493353843689,0
+carpet,240,RGB template,test/hole/015.png,hole,0.11756481230258942,0
+carpet,240,RGB template,test/hole/016.png,hole,0.11731715500354767,0
+carpet,240,RGB template,test/metal_contamination/000.png,metal_contamination,0.10748695582151413,0
+carpet,240,RGB template,test/metal_contamination/001.png,metal_contamination,0.11182798445224762,0
+carpet,240,RGB template,test/metal_contamination/002.png,metal_contamination,0.11452196538448334,0
+carpet,240,RGB template,test/metal_contamination/003.png,metal_contamination,0.11409690976142883,0
+carpet,240,RGB template,test/metal_contamination/004.png,metal_contamination,0.11253915727138519,0
+carpet,240,RGB template,test/metal_contamination/005.png,metal_contamination,0.10696103423833847,0
+carpet,240,RGB template,test/metal_contamination/006.png,metal_contamination,0.10966131091117859,0
+carpet,240,RGB template,test/metal_contamination/007.png,metal_contamination,0.10697150975465775,0
+carpet,240,RGB template,test/metal_contamination/008.png,metal_contamination,0.1061084046959877,0
+carpet,240,RGB template,test/metal_contamination/009.png,metal_contamination,0.11034829914569855,0
+carpet,240,RGB template,test/metal_contamination/010.png,metal_contamination,0.1049499362707138,0
+carpet,240,RGB template,test/metal_contamination/011.png,metal_contamination,0.10455020517110825,0
+carpet,240,RGB template,test/metal_contamination/012.png,metal_contamination,0.10419481247663498,0
+carpet,240,RGB template,test/metal_contamination/013.png,metal_contamination,0.10957317054271698,0
+carpet,240,RGB template,test/metal_contamination/014.png,metal_contamination,0.11024557799100876,0
+carpet,240,RGB template,test/metal_contamination/015.png,metal_contamination,0.11005005240440369,0
+carpet,240,RGB template,test/metal_contamination/016.png,metal_contamination,0.11148765683174133,0
+carpet,240,RGB template,test/thread/000.png,thread,0.11299367994070053,0
+carpet,240,RGB template,test/thread/001.png,thread,0.11224459111690521,0
+carpet,240,RGB template,test/thread/002.png,thread,0.11704757064580917,0
+carpet,240,RGB template,test/thread/003.png,thread,0.11539695411920547,0
+carpet,240,RGB template,test/thread/004.png,thread,0.11811193078756332,0
+carpet,240,RGB template,test/thread/005.png,thread,0.12656386196613312,0
+carpet,240,RGB template,test/thread/006.png,thread,0.11870863288640976,0
+carpet,240,RGB template,test/thread/007.png,thread,0.11775585263967514,0
+carpet,240,RGB template,test/thread/008.png,thread,0.17286647856235504,1
+carpet,240,RGB template,test/thread/009.png,thread,0.11384862661361694,0
+carpet,240,RGB template,test/thread/010.png,thread,0.11846274882555008,0
+carpet,240,RGB template,test/thread/011.png,thread,0.11200888454914093,0
+carpet,240,RGB template,test/thread/012.png,thread,0.1264117956161499,0
+carpet,240,RGB template,test/thread/013.png,thread,0.12471386790275574,0
+carpet,240,RGB template,test/thread/014.png,thread,0.10877998918294907,0
+carpet,240,RGB template,test/thread/015.png,thread,0.11540121585130692,0
+carpet,240,RGB template,test/thread/016.png,thread,0.11711551249027252,0
+carpet,240,RGB template,test/thread/017.png,thread,0.12135525047779083,0
+carpet,240,RGB template,test/thread/018.png,thread,0.11776823550462723,0
+carpet,240,PaDiM,test/color/000.png,color,3.9494073390960693,1
+carpet,240,PaDiM,test/color/001.png,color,3.8552050590515137,1
+carpet,240,PaDiM,test/color/002.png,color,3.132432460784912,1
+carpet,240,PaDiM,test/color/003.png,color,3.3571951389312744,1
+carpet,240,PaDiM,test/color/004.png,color,4.1150431632995605,1
+carpet,240,PaDiM,test/color/005.png,color,3.5158982276916504,1
+carpet,240,PaDiM,test/color/006.png,color,3.129229784011841,1
+carpet,240,PaDiM,test/color/007.png,color,3.6000592708587646,1
+carpet,240,PaDiM,test/color/008.png,color,4.342987060546875,1
+carpet,240,PaDiM,test/color/009.png,color,4.100029945373535,1
+carpet,240,PaDiM,test/color/010.png,color,3.21065354347229,1
+carpet,240,PaDiM,test/color/011.png,color,3.7240636348724365,1
+carpet,240,PaDiM,test/color/012.png,color,3.5713841915130615,1
+carpet,240,PaDiM,test/color/013.png,color,4.305359363555908,1
+carpet,240,PaDiM,test/color/014.png,color,2.8422746658325195,0
+carpet,240,PaDiM,test/color/015.png,color,3.524350166320801,1
+carpet,240,PaDiM,test/color/016.png,color,3.541666030883789,1
+carpet,240,PaDiM,test/color/017.png,color,2.8568620681762695,0
+carpet,240,PaDiM,test/color/018.png,color,3.552234649658203,1
+carpet,240,PaDiM,test/cut/000.png,cut,5.580081939697266,1
+carpet,240,PaDiM,test/cut/001.png,cut,4.7967119216918945,1
+carpet,240,PaDiM,test/cut/002.png,cut,4.017302513122559,1
+carpet,240,PaDiM,test/cut/003.png,cut,4.572576522827148,1
+carpet,240,PaDiM,test/cut/004.png,cut,3.56467604637146,1
+carpet,240,PaDiM,test/cut/005.png,cut,4.200652599334717,1
+carpet,240,PaDiM,test/cut/006.png,cut,4.852685928344727,1
+carpet,240,PaDiM,test/cut/007.png,cut,2.9961178302764893,1
+carpet,240,PaDiM,test/cut/008.png,cut,3.133937120437622,1
+carpet,240,PaDiM,test/cut/009.png,cut,5.109612464904785,1
+carpet,240,PaDiM,test/cut/010.png,cut,3.521024227142334,1
+carpet,240,PaDiM,test/cut/011.png,cut,5.7943525314331055,1
+carpet,240,PaDiM,test/cut/012.png,cut,5.203896522521973,1
+carpet,240,PaDiM,test/cut/013.png,cut,4.147436618804932,1
+carpet,240,PaDiM,test/cut/014.png,cut,5.60041618347168,1
+carpet,240,PaDiM,test/cut/015.png,cut,5.267011642456055,1
+carpet,240,PaDiM,test/cut/016.png,cut,3.765886068344116,1
+carpet,240,PaDiM,test/good/000.png,good,2.5602505207061768,0
+carpet,240,PaDiM,test/good/001.png,good,2.710968255996704,0
+carpet,240,PaDiM,test/good/002.png,good,2.652144432067871,0
+carpet,240,PaDiM,test/good/003.png,good,2.71354603767395,0
+carpet,240,PaDiM,test/good/004.png,good,2.8066813945770264,0
+carpet,240,PaDiM,test/good/005.png,good,2.61090350151062,0
+carpet,240,PaDiM,test/good/006.png,good,2.822744846343994,0
+carpet,240,PaDiM,test/good/007.png,good,2.8076632022857666,0
+carpet,240,PaDiM,test/good/008.png,good,2.739173412322998,0
+carpet,240,PaDiM,test/good/009.png,good,2.8285672664642334,0
+carpet,240,PaDiM,test/good/010.png,good,2.640695571899414,0
+carpet,240,PaDiM,test/good/011.png,good,2.8168177604675293,0
+carpet,240,PaDiM,test/good/012.png,good,2.73726749420166,0
+carpet,240,PaDiM,test/good/013.png,good,2.7319345474243164,0
+carpet,240,PaDiM,test/good/014.png,good,2.7769362926483154,0
+carpet,240,PaDiM,test/good/015.png,good,2.795236587524414,0
+carpet,240,PaDiM,test/good/016.png,good,2.7756407260894775,0
+carpet,240,PaDiM,test/good/017.png,good,2.5872533321380615,0
+carpet,240,PaDiM,test/good/018.png,good,2.60901141166687,0
+carpet,240,PaDiM,test/good/019.png,good,3.2364253997802734,1
+carpet,240,PaDiM,test/good/020.png,good,2.634705066680908,0
+carpet,240,PaDiM,test/good/021.png,good,2.664750576019287,0
+carpet,240,PaDiM,test/good/022.png,good,2.6723318099975586,0
+carpet,240,PaDiM,test/good/023.png,good,2.6595828533172607,0
+carpet,240,PaDiM,test/good/024.png,good,2.5730557441711426,0
+carpet,240,PaDiM,test/good/025.png,good,2.633557081222534,0
+carpet,240,PaDiM,test/good/026.png,good,2.6913275718688965,0
+carpet,240,PaDiM,test/good/027.png,good,2.5024216175079346,0
+carpet,240,PaDiM,test/hole/000.png,hole,3.35530686378479,1
+carpet,240,PaDiM,test/hole/001.png,hole,2.4179725646972656,0
+carpet,240,PaDiM,test/hole/002.png,hole,3.478579044342041,1
+carpet,240,PaDiM,test/hole/003.png,hole,4.814830780029297,1
+carpet,240,PaDiM,test/hole/004.png,hole,4.975673198699951,1
+carpet,240,PaDiM,test/hole/005.png,hole,5.9780097007751465,1
+carpet,240,PaDiM,test/hole/006.png,hole,4.782848834991455,1
+carpet,240,PaDiM,test/hole/007.png,hole,7.094801425933838,1
+carpet,240,PaDiM,test/hole/008.png,hole,4.87900447845459,1
+carpet,240,PaDiM,test/hole/009.png,hole,4.537142753601074,1
+carpet,240,PaDiM,test/hole/010.png,hole,5.418354034423828,1
+carpet,240,PaDiM,test/hole/011.png,hole,4.781837463378906,1
+carpet,240,PaDiM,test/hole/012.png,hole,2.9650819301605225,1
+carpet,240,PaDiM,test/hole/013.png,hole,4.100243091583252,1
+carpet,240,PaDiM,test/hole/014.png,hole,6.061326026916504,1
+carpet,240,PaDiM,test/hole/015.png,hole,5.450839996337891,1
+carpet,240,PaDiM,test/hole/016.png,hole,4.246514320373535,1
+carpet,240,PaDiM,test/metal_contamination/000.png,metal_contamination,2.6092495918273926,0
+carpet,240,PaDiM,test/metal_contamination/001.png,metal_contamination,2.6659836769104004,0
+carpet,240,PaDiM,test/metal_contamination/002.png,metal_contamination,3.2938036918640137,1
+carpet,240,PaDiM,test/metal_contamination/003.png,metal_contamination,3.3682141304016113,1
+carpet,240,PaDiM,test/metal_contamination/004.png,metal_contamination,4.3292412757873535,1
+carpet,240,PaDiM,test/metal_contamination/005.png,metal_contamination,4.900126934051514,1
+carpet,240,PaDiM,test/metal_contamination/006.png,metal_contamination,4.060138702392578,1
+carpet,240,PaDiM,test/metal_contamination/007.png,metal_contamination,4.478456020355225,1
+carpet,240,PaDiM,test/metal_contamination/008.png,metal_contamination,4.994387626647949,1
+carpet,240,PaDiM,test/metal_contamination/009.png,metal_contamination,3.315700054168701,1
+carpet,240,PaDiM,test/metal_contamination/010.png,metal_contamination,4.195766448974609,1
+carpet,240,PaDiM,test/metal_contamination/011.png,metal_contamination,3.6264541149139404,1
+carpet,240,PaDiM,test/metal_contamination/012.png,metal_contamination,3.879287004470825,1
+carpet,240,PaDiM,test/metal_contamination/013.png,metal_contamination,5.211301803588867,1
+carpet,240,PaDiM,test/metal_contamination/014.png,metal_contamination,2.782457113265991,0
+carpet,240,PaDiM,test/metal_contamination/015.png,metal_contamination,3.0575947761535645,1
+carpet,240,PaDiM,test/metal_contamination/016.png,metal_contamination,2.587139368057251,0
+carpet,240,PaDiM,test/thread/000.png,thread,4.906397342681885,1
+carpet,240,PaDiM,test/thread/001.png,thread,2.625704050064087,0
+carpet,240,PaDiM,test/thread/002.png,thread,3.8332152366638184,1
+carpet,240,PaDiM,test/thread/003.png,thread,4.2527666091918945,1
+carpet,240,PaDiM,test/thread/004.png,thread,4.506710052490234,1
+carpet,240,PaDiM,test/thread/005.png,thread,8.066423416137695,1
+carpet,240,PaDiM,test/thread/006.png,thread,5.618865489959717,1
+carpet,240,PaDiM,test/thread/007.png,thread,4.478344917297363,1
+carpet,240,PaDiM,test/thread/008.png,thread,6.491878032684326,1
+carpet,240,PaDiM,test/thread/009.png,thread,2.879603624343872,0
+carpet,240,PaDiM,test/thread/010.png,thread,4.12062406539917,1
+carpet,240,PaDiM,test/thread/011.png,thread,3.389841079711914,1
+carpet,240,PaDiM,test/thread/012.png,thread,5.282595634460449,1
+carpet,240,PaDiM,test/thread/013.png,thread,5.819328784942627,1
+carpet,240,PaDiM,test/thread/014.png,thread,3.0801682472229004,1
+carpet,240,PaDiM,test/thread/015.png,thread,2.6295042037963867,0
+carpet,240,PaDiM,test/thread/016.png,thread,4.186363697052002,1
+carpet,240,PaDiM,test/thread/017.png,thread,6.639076232910156,1
+carpet,240,PaDiM,test/thread/018.png,thread,2.7284951210021973,0
